@@ -1,0 +1,35 @@
+# Masked drum-grid model v0 on the REAL re-cut data (docs/grid_format.md v0.1): centred grid (shift 0.5), 4 true 4/4
+# bars, songs with align_score < 0.6 removed at repack time (recut_repack.py --min-align 0.6). train windows 362,695 /
+# val windows 4,548  ->  362,695 // 128 = 2,833 steps per epoch (drop_last); 8 epochs = 22,664 steps. Val hit loss is
+# evaluated every 1,000 steps on ALL val windows (fixed masks); best.pt = lowest val hit loss (kept; the cosine schedule
+# runs to 22,664 steps, last.pt is the end of training). Launch:
+#   CUDA_VISIBLE_DEVICES=0 python scripts/diffusion/train.py --config configs/diffusion/masked_v0_real.yaml
+data_dir: data/recut_v0/grid_centred_mmap/train
+val_data_dir: data/recut_v0/grid_centred_mmap/val
+train_split: train
+val_split: validation
+output_dir: outputs/masked_v0_real
+grid_shift: 0.5               # step_s convention of the shards; read by scripts/diffusion/eval.py / sample.py (export times)
+
+model: {n_layers: 8, d_model: 384, n_heads: 6, ffn_mult: 4, dropout: 0.1}
+masking: {p_full: 0.10, ratio_jitter: 0.1}
+tags: {p_drop_all: 0.10, p_drop_field: 0.05}
+loss: {pos_weight: 1.0, w_vel: 1.0, w_off: 1.0}   # overall positive rate 0.0125 (hits / (192 * 22)); undecided
+
+train:
+  batch_size: 128
+  steps: 22664
+  lr: 3.0e-4
+  min_lr_ratio: 0.05
+  warmup: 2000
+  weight_decay: 0.01
+  grad_clip: 1.0
+  bf16: true
+  eval_every: 1000
+  eval_windows: 4548          # all validation windows
+  save_every: 1000
+  log_every: 50
+  num_workers: 4
+  seed: 0
+
+sample: {sampler: balanced, steps: 8, hit_rule: sample, vel_rule: argmax, guidance_scale: 1.0}

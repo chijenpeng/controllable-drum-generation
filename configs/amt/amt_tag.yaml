@@ -1,0 +1,50 @@
+# AMT-Tag, first configuration (fixed step budget). It is configs/amt/amt_baseline.yaml with backbone amt-tag,
+# structured prompts, the relabelled windows (scripts/data/build_v2tags.py), max_midi_tokens 1012 (12 prefix ids + 1012
+# = 1024 = max_length) and learning rate 3e-4. The evaluation scripts read this file for the shared model settings.
+# Train with scripts/amt/train.py (it registers amt-tag and pins the base model to revision 93b6eb7).
+# data_dir/validation.jsonl is also read as eval data, so the eval list holds that file twice; limit_eval 1000 keeps
+# its first 1,000 windows, the same set as listing it once. Paths are relative to the repository root.
+backbone: amt-tag
+model_name: stanford-crfm/music-medium-800k
+data_dir: data/processed/gigamidi22k_4bar_v2tags
+eval_data_dirs: [data/processed/gigamidi22k_4bar_v2tags]
+train_split: train
+eval_split: validation
+limit_eval: 1000
+limit_eval_mode: head  # the first 1,000 windows, as in the original run
+mode: anticipate
+max_length: 1024
+max_midi_tokens: 1012
+append_eos: false
+instr_drop_prob: 0.5
+attr_drop_prob: 0.3
+task_only_prob: 0.15
+prompt_style: structured
+
+dtype: bfloat16
+attn_implementation: eager  # required: SDPA ignores scale_attn_by_inverse_layer_idx
+gradient_checkpointing: true
+kit_vocab: true
+kit_init_noise: 0.01
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: [c_attn, c_proj, c_fc]
+
+output_dir: runs/amt_tag_first
+learning_rate: 3.0e-4
+num_train_epochs: 100
+max_steps: 2766
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 16
+warmup_ratio: 0.03
+lr_scheduler_type: cosine
+logging_steps: 10
+eval_steps: 250
+save_steps: 250
+save_total_limit: 3  # the best eval-loss checkpoint is always kept
+dataloader_num_workers: 3
+report_to: [none]
+seed: 0

@@ -1,0 +1,50 @@
+# AMT-Tag trained to convergence: amt_tag.yaml with a 3-epoch cosine schedule, evaluation and checkpoints every 500
+# steps and early stopping after 6 evaluations without a lower eval_loss; the best checkpoint becomes adapter/.
+# Changed keys: num_train_epochs 3, max_steps -1, eval_steps 500, save_steps 500, early_stopping_patience 6, output_dir
+# and per_device_eval_batch_size 1 (transformers 4.57 averages eval_loss per batch over its tokens and then over
+# windows, so batch 1 weights every window equally). Paths are relative to the repository root.
+backbone: amt-tag
+model_name: stanford-crfm/music-medium-800k
+data_dir: data/processed/gigamidi22k_4bar_v2tags
+eval_data_dirs: [data/processed/gigamidi22k_4bar_v2tags]
+train_split: train
+eval_split: validation
+limit_eval: 1000
+limit_eval_mode: head  # the first 1,000 windows, as in the original run
+mode: anticipate
+max_length: 1024
+max_midi_tokens: 1012
+append_eos: false
+instr_drop_prob: 0.5
+attr_drop_prob: 0.3
+task_only_prob: 0.15
+prompt_style: structured
+
+dtype: bfloat16
+attn_implementation: eager  # required: SDPA ignores scale_attn_by_inverse_layer_idx
+gradient_checkpointing: true
+kit_vocab: true
+kit_init_noise: 0.01
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: [c_attn, c_proj, c_fc]
+
+output_dir: runs/amt_tag_earlier
+learning_rate: 3.0e-4
+num_train_epochs: 3
+max_steps: -1
+early_stopping_patience: 6
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+warmup_ratio: 0.03
+lr_scheduler_type: cosine
+logging_steps: 10
+eval_steps: 500
+save_steps: 500
+save_total_limit: 3  # the best eval-loss checkpoint is always kept
+dataloader_num_workers: 3
+report_to: [none]
+seed: 0

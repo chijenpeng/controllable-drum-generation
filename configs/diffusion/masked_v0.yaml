@@ -1,0 +1,31 @@
+# Conditional iterative masked generation of drum grids (v0). See src/drumgen/diffusion/. Real shards:
+# scripts/data/recut_build.py + recut_repack.py output (docs/grid_format.md): *.npz + *.jsonl per shard, all splits in
+# one dir.
+data_dir: data/grid
+val_data_dir: null            # null = same dir, split val_split
+train_split: train
+val_split: validation
+output_dir: outputs/masked_v0
+
+model: {n_layers: 8, d_model: 384, n_heads: 6, ffn_mult: 4, dropout: 0.1}
+masking: {p_full: 0.10, ratio_jitter: 0.1}       # p_full: whole window masked; jitter: std of the per-articulation ratio noise
+tags: {p_drop_all: 0.10, p_drop_field: 0.05}     # all tags -> NULL / each field -> NULL (accompaniment is never dropped)
+loss: {pos_weight: 1.0, w_vel: 1.0, w_off: 1.0}  # hit BCE on masked positions; vel / off CE on masked gold hits
+
+train:
+  batch_size: 128
+  steps: 60000
+  lr: 3.0e-4
+  min_lr_ratio: 0.05
+  warmup: 2000
+  weight_decay: 0.01
+  grad_clip: 1.0
+  bf16: true                  # autocast on CUDA only
+  eval_every: 1000
+  eval_windows: 4096          # validation windows per evaluation (fixed subset, fixed masks)
+  save_every: 1000            # last.pt; best.pt is written at each evaluation that improves the val hit loss
+  log_every: 50
+  num_workers: 4
+  seed: 0
+
+sample: {sampler: balanced, steps: 8, hit_rule: sample, vel_rule: argmax, guidance_scale: 1.0}

@@ -1,0 +1,907 @@
+{
+ "segments": "processed/gigamidi22k_4bar_v2tags/validation.jsonl",
+ "segments_sha256": "12b5190478fa7000331f293799702a45b71481920e8ffbfc61dfac8304848c7c",
+ "selection": "select_segments(per_song=1, max_songs=150)",
+ "windows": [
+  {
+   "index": 10,
+   "song_id": "0075a9fd0b7e05f054789d63d178a5bb",
+   "start": 88.0,
+   "end": 96.0
+  },
+  {
+   "index": 65,
+   "song_id": "01a42d89a3d51bb062071661f0681c9f",
+   "start": 21.695,
+   "end": 24.407
+  },
+  {
+   "index": 90,
+   "song_id": "02b14c7f83fe05f2d06a4d2c5616753a",
+   "start": 161.684,
+   "end": 171.789
+  },
+  {
+   "index": 148,
+   "song_id": "03f3e2c02f0f61e8142fd1049bd6dd5d",
+   "start": 109.714,
+   "end": 118.857
+  },
+  {
+   "index": 173,
+   "song_id": "0479d22d42e746ae52fddf47dc2ea391",
+   "start": 16.271,
+   "end": 24.407
+  },
+  {
+   "index": 202,
+   "song_id": "050b8475aa65b52b1162800e288372d4",
+   "start": 7.5,
+   "end": 15.0
+  },
+  {
+   "index": 230,
+   "song_id": "05f7863dfae101cbf819d4f3ada064f5",
+   "start": 175.61,
+   "end": 187.317
+  },
+  {
+   "index": 282,
+   "song_id": "087dc2d9bfbe3c4161fb43420a47c67b",
+   "start": 132.414,
+   "end": 139.034
+  },
+  {
+   "index": 321,
+   "song_id": "0ac68ec6594fc26e383c6fb4590a48d0",
+   "start": 11.566,
+   "end": 23.133
+  },
+  {
+   "index": 424,
+   "song_id": "0c0c3ba74a4977fc635b2673ef3db7c9",
+   "start": 131.368,
+   "end": 141.474
+  },
+  {
+   "index": 447,
+   "song_id": "0d8138056a0eef81549cfdf1e981fcf3",
+   "start": 132.414,
+   "end": 143.448
+  },
+  {
+   "index": 472,
+   "song_id": "10493b949d33217a74d7d93ed34458bf",
+   "start": 18.286,
+   "end": 22.857
+  },
+  {
+   "index": 502,
+   "song_id": "1192f4cf860b24b5751fb8f1c44f8119",
+   "start": 184.0,
+   "end": 192.0
+  },
+  {
+   "index": 537,
+   "song_id": "128239bc9dbc9348086683fb61a492fe",
+   "start": 108.169,
+   "end": 121.69
+  },
+  {
+   "index": 577,
+   "song_id": "16b7428f9cbf49f522820f799febbcfb",
+   "start": 124.235,
+   "end": 129.882
+  },
+  {
+   "index": 604,
+   "song_id": "16d282a6f9b19746f1c842bb155ef865",
+   "start": 27.273,
+   "end": 36.364
+  },
+  {
+   "index": 650,
+   "song_id": "1968a487a5c12483d3130e24c915ff05",
+   "start": 84.0,
+   "end": 96.0
+  },
+  {
+   "index": 704,
+   "song_id": "1977f7dccded0085214cc6218cc7d45c",
+   "start": 78.545,
+   "end": 87.273
+  },
+  {
+   "index": 749,
+   "song_id": "1c353063152ad3a28dd80a96cd0d5380",
+   "start": 36.0,
+   "end": 42.0
+  },
+  {
+   "index": 795,
+   "song_id": "1ef56926ceb2e6df2b2d92278827adad",
+   "start": 100.8,
+   "end": 115.2
+  },
+  {
+   "index": 825,
+   "song_id": "1fff4fdfdbdd5a2f95df0c3c0b9f0a2f",
+   "start": 76.8,
+   "end": 86.4
+  },
+  {
+   "index": 846,
+   "song_id": "212c8757f003ae08848210f21a2576eb",
+   "start": 41.739,
+   "end": 50.087
+  },
+  {
+   "index": 884,
+   "song_id": "23604636a59973a425b53ebdd5562069",
+   "start": 67.765,
+   "end": 73.412
+  },
+  {
+   "index": 903,
+   "song_id": "28acb0b9f328d8c957292ecad6708f80",
+   "start": 32.0,
+   "end": 40.0
+  },
+  {
+   "index": 973,
+   "song_id": "2ad0f65775bbefc353a8cc9ae1fa633e",
+   "start": 129.148,
+   "end": 136.323
+  },
+  {
+   "index": 1003,
+   "song_id": "2b31c8db8b547c738feba18ffd0ce1e7",
+   "start": 29.698,
+   "end": 37.123
+  },
+  {
+   "index": 1052,
+   "song_id": "2d8c1a4075632d4439285e620bd6a927",
+   "start": 103.291,
+   "end": 109.367
+  },
+  {
+   "index": 1090,
+   "song_id": "30b939d44635a289370eaaf4646ac176",
+   "start": 101.053,
+   "end": 111.158
+  },
+  {
+   "index": 1123,
+   "song_id": "31bcac5cd6704d9c400f4086518f8fa2",
+   "start": 26.966,
+   "end": 33.708
+  },
+  {
+   "index": 1169,
+   "song_id": "33318766aac3bf67838019f917ac029b",
+   "start": 120.0,
+   "end": 130.0
+  },
+  {
+   "index": 1233,
+   "song_id": "3425bf867f639042d20c39547f66ce82",
+   "start": 73.443,
+   "end": 76.066
+  },
+  {
+   "index": 1269,
+   "song_id": "3532363257bf5c1d824ea567051ad624",
+   "start": 74.894,
+   "end": 81.702
+  },
+  {
+   "index": 1312,
+   "song_id": "36132fb77df6d1e43e4837c0ec593ffa",
+   "start": 203.894,
+   "end": 212.389
+  },
+  {
+   "index": 1391,
+   "song_id": "369fe5876fd61ee551716a6ecb90c242",
+   "start": 81.702,
+   "end": 91.915
+  },
+  {
+   "index": 1449,
+   "song_id": "384c458106faa5dfd2b20108106ce536",
+   "start": 118.652,
+   "end": 129.438
+  },
+  {
+   "index": 1537,
+   "song_id": "38984ca80db956b576e0b1e7e36fcd3e",
+   "start": 100.8,
+   "end": 104.4
+  },
+  {
+   "index": 1580,
+   "song_id": "3b5e76a3687d88ffaeed4bfcc655f7cd",
+   "start": 16.0,
+   "end": 24.0
+  },
+  {
+   "index": 1618,
+   "song_id": "3f6d79123b8683af2fd799b8c9997c3c",
+   "start": 83.478,
+   "end": 91.826
+  },
+  {
+   "index": 1650,
+   "song_id": "40c5a1856c32cccaaa84e6e6fd7e9dfc",
+   "start": 22.857,
+   "end": 30.476
+  },
+  {
+   "index": 1699,
+   "song_id": "41d4e203855101033450670631c89d07",
+   "start": 99.048,
+   "end": 106.667
+  },
+  {
+   "index": 1736,
+   "song_id": "42c24d25904ad938a775cfe1fb9fe069",
+   "start": 65.882,
+   "end": 70.588
+  },
+  {
+   "index": 1782,
+   "song_id": "46097f4003c5abfb67334fb783ad999f",
+   "start": 11.566,
+   "end": 17.349
+  },
+  {
+   "index": 1833,
+   "song_id": "4767de842a59309f48913deee2055029",
+   "start": 39.763,
+   "end": 45.444
+  },
+  {
+   "index": 1869,
+   "song_id": "4a3b9a7e630db8d5bda4705ecccbf23b",
+   "start": 89.302,
+   "end": 100.465
+  },
+  {
+   "index": 1908,
+   "song_id": "4c1942a91b5d50b6b9fd831cb083f081",
+   "start": 88.0,
+   "end": 96.0
+  },
+  {
+   "index": 1923,
+   "song_id": "4c4f2ff5efe1d6405153e0a45e09fd51",
+   "start": 20.87,
+   "end": 25.043
+  },
+  {
+   "index": 1964,
+   "song_id": "4d0a98fba4a2cb0340740410fcbab73f",
+   "start": 101.722,
+   "end": 108.079
+  },
+  {
+   "index": 2008,
+   "song_id": "4d7dbd66d909721767316c17abe45455",
+   "start": 29.202,
+   "end": 36.502
+  },
+  {
+   "index": 2026,
+   "song_id": "4e1d05f6b6506327ea8ce03bccf74821",
+   "start": 26.483,
+   "end": 29.793
+  },
+  {
+   "index": 2060,
+   "song_id": "4e5592cc67b6f81b85036ff51a715a29",
+   "start": 64.0,
+   "end": 80.0
+  },
+  {
+   "index": 2082,
+   "song_id": "52871f1d0f16f62edfc05c310e8ef820",
+   "start": 141.474,
+   "end": 151.579
+  },
+  {
+   "index": 2143,
+   "song_id": "546507c72a59f731172d3a7ab6df450e",
+   "start": 55.579,
+   "end": 60.632
+  },
+  {
+   "index": 2202,
+   "song_id": "5604715b8668a179c22a74a52886b88b",
+   "start": 125.538,
+   "end": 132.923
+  },
+  {
+   "index": 2269,
+   "song_id": "56e728608d3a04f656f2c3179d5cd711",
+   "start": 172.8,
+   "end": 182.4
+  },
+  {
+   "index": 2312,
+   "song_id": "5850af418100ed4341219c0abba240bb",
+   "start": 94.545,
+   "end": 101.818
+  },
+  {
+   "index": 2336,
+   "song_id": "5a8659c713be76a520b5bb50af41998f",
+   "start": 29.448,
+   "end": 36.81
+  },
+  {
+   "index": 2394,
+   "song_id": "5c85379dbd0c9c8a062391bb705a062e",
+   "start": 104.0,
+   "end": 112.0
+  },
+  {
+   "index": 2444,
+   "song_id": "5dacdde754533933da0fd42670225b2e",
+   "start": 155.077,
+   "end": 162.462
+  },
+  {
+   "index": 2505,
+   "song_id": "60aacae5d05dcce5e5a78868b3e56fc2",
+   "start": 75.506,
+   "end": 80.899
+  },
+  {
+   "index": 2557,
+   "song_id": "619ed9ae1a11d3e0e66ddf6af024d1f7",
+   "start": 84.211,
+   "end": 92.632
+  },
+  {
+   "index": 2603,
+   "song_id": "62a59c8f455742114d6022b3004c7e80",
+   "start": 116.636,
+   "end": 125.607
+  },
+  {
+   "index": 2657,
+   "song_id": "636da93ba889d2accbba9576781a6043",
+   "start": 109.714,
+   "end": 123.429
+  },
+  {
+   "index": 2749,
+   "song_id": "64d952f8bf26c6dad5517dd02be6f2d6",
+   "start": 173.858,
+   "end": 181.417
+  },
+  {
+   "index": 2800,
+   "song_id": "66091be6fecb93f8b5a26165c17bf04f",
+   "start": 110.345,
+   "end": 121.379
+  },
+  {
+   "index": 2839,
+   "song_id": "6a37f6c08e71c19f0aea8dea7baa74f5",
+   "start": 59.077,
+   "end": 66.462
+  },
+  {
+   "index": 2864,
+   "song_id": "6d101c22b77e399705dea256a1bc3260",
+   "start": 130.485,
+   "end": 139.806
+  },
+  {
+   "index": 2885,
+   "song_id": "6e043da059dff9236d583ff7390a1380",
+   "start": 41.143,
+   "end": 46.286
+  },
+  {
+   "index": 2931,
+   "song_id": "6f51a5365356ace9ac67846ed5494b38",
+   "start": 107.731,
+   "end": 116.708
+  },
+  {
+   "index": 2991,
+   "song_id": "71db370eb3020e12166b055e6cbf64e7",
+   "start": 84.48,
+   "end": 92.16
+  },
+  {
+   "index": 3031,
+   "song_id": "729232632ac0c1b4907c5e46fbf54963",
+   "start": 23.058,
+   "end": 30.745
+  },
+  {
+   "index": 3067,
+   "song_id": "751b76e84b53e6a760c5f0bc3c2ecfbb",
+   "start": 72.0,
+   "end": 79.2
+  },
+  {
+   "index": 3105,
+   "song_id": "760850ee202e1ad89f2d2deeb51da9d6",
+   "start": 23.607,
+   "end": 27.541
+  },
+  {
+   "index": 3150,
+   "song_id": "77718bf6879c9061d788009ecc1c3c2d",
+   "start": 71.111,
+   "end": 75.556
+  },
+  {
+   "index": 3207,
+   "song_id": "798e858f8653679d1a16eef2dbc00997",
+   "start": 110.4,
+   "end": 115.2
+  },
+  {
+   "index": 3272,
+   "song_id": "7c61b585f5bafbac281fb44fe6385459",
+   "start": 96.0,
+   "end": 109.714
+  },
+  {
+   "index": 3285,
+   "song_id": "7d14de06d7d115d175f7cab0b4f30713",
+   "start": 80.0,
+   "end": 96.0
+  },
+  {
+   "index": 3310,
+   "song_id": "7ea0e35dcca76dd85cbfda32f1e8693c",
+   "start": 77.576,
+   "end": 87.273
+  },
+  {
+   "index": 3381,
+   "song_id": "7f0f272feaa95667fe7c1c095433d8ea",
+   "start": 91.915,
+   "end": 99.574
+  },
+  {
+   "index": 3435,
+   "song_id": "801413c42d6ea2979a14e6bdca3e0198",
+   "start": 36.0,
+   "end": 42.0
+  },
+  {
+   "index": 3477,
+   "song_id": "8172e8b45ddd610f5dadf533ce057582",
+   "start": 120.0,
+   "end": 128.0
+  },
+  {
+   "index": 3521,
+   "song_id": "85158c54cbc2bbba29076e5958e44470",
+   "start": 108.308,
+   "end": 113.231
+  },
+  {
+   "index": 3586,
+   "song_id": "85a6fb0f2ab4075cf44c988b6082728e",
+   "start": 148.837,
+   "end": 156.279
+  },
+  {
+   "index": 3643,
+   "song_id": "880127bf1e44399e963720246d84645e",
+   "start": 102.0,
+   "end": 108.0
+  },
+  {
+   "index": 3687,
+   "song_id": "89677d75032a5f6ac381d65b4a60e25a",
+   "start": 106.667,
+   "end": 116.364
+  },
+  {
+   "index": 3720,
+   "song_id": "8ad5980f170c664216848840d553362a",
+   "start": 119.216,
+   "end": 125.49
+  },
+  {
+   "index": 3774,
+   "song_id": "8b733d4eeccd2c22eb7071e40a0d9d60",
+   "start": 106.667,
+   "end": 111.515
+  },
+  {
+   "index": 3817,
+   "song_id": "8db064fc2147f51a6b21dfdb5f55fbaf",
+   "start": 93.134,
+   "end": 100.299
+  },
+  {
+   "index": 3851,
+   "song_id": "8ee48485395d835844fa4567d0994626",
+   "start": 21.677,
+   "end": 24.774
+  },
+  {
+   "index": 3875,
+   "song_id": "8f8fdeffef352cc4d76bf7436065425f",
+   "start": 128.0,
+   "end": 137.143
+  },
+  {
+   "index": 3908,
+   "song_id": "91949be70efd5ba70adb8d1e12ece26a",
+   "start": 20.0,
+   "end": 24.0
+  },
+  {
+   "index": 3940,
+   "song_id": "925a54d09d348cc00f7a63cad8af208a",
+   "start": 33.103,
+   "end": 41.379
+  },
+  {
+   "index": 3984,
+   "song_id": "92fa957fb485cc4e1750e82c663f1372",
+   "start": 38.4,
+   "end": 48.0
+  },
+  {
+   "index": 4013,
+   "song_id": "95fbf4b5ac71116a6b62315d456285b7",
+   "start": 62.951,
+   "end": 70.82
+  },
+  {
+   "index": 4043,
+   "song_id": "97a2e97c511444bbfb150643b21aa0c3",
+   "start": 104.186,
+   "end": 111.628
+  },
+  {
+   "index": 4077,
+   "song_id": "98d05c950f7b60a38cda3b68a6e6f05b",
+   "start": 111.845,
+   "end": 121.165
+  },
+  {
+   "index": 4137,
+   "song_id": "99c156b9f5d2ceac444f7ff209173ede",
+   "start": 153.231,
+   "end": 155.077
+  },
+  {
+   "index": 4220,
+   "song_id": "9acfaac0bfb32db6329734a57e81ee68",
+   "start": 153.6,
+   "end": 172.8
+  },
+  {
+   "index": 4255,
+   "song_id": "9d7325b45f3e9100c21730a6f626555c",
+   "start": 23.133,
+   "end": 34.699
+  },
+  {
+   "index": 4278,
+   "song_id": "9e0eff593a9335b7af896618a6a7defd",
+   "start": 121.905,
+   "end": 137.143
+  },
+  {
+   "index": 4296,
+   "song_id": "9f73f0dd8cb0b3a978ad8c670830e9d8",
+   "start": 24.345,
+   "end": 32.46
+  },
+  {
+   "index": 4327,
+   "song_id": "a0f56d60deed01e8259a3ba5283af1a7",
+   "start": 121.905,
+   "end": 129.524
+  },
+  {
+   "index": 4372,
+   "song_id": "a168a8ef82fba018251fc34f4f636b20",
+   "start": 16.941,
+   "end": 22.588
+  },
+  {
+   "index": 4417,
+   "song_id": "a522b84645422a905815778383a24bb0",
+   "start": 101.053,
+   "end": 111.158
+  },
+  {
+   "index": 4450,
+   "song_id": "a6af69d59b9bfd6414a830ece9177e2e",
+   "start": 79.059,
+   "end": 90.353
+  },
+  {
+   "index": 4512,
+   "song_id": "a723f43556cfd119e3557ce9938f6a31",
+   "start": 19.2,
+   "end": 28.8
+  },
+  {
+   "index": 4516,
+   "song_id": "a77f44eee7c29525b4964b77625922ab",
+   "start": 16.552,
+   "end": 24.828
+  },
+  {
+   "index": 4550,
+   "song_id": "ac2b4b584c66c1d4f8c8256a60d94010",
+   "start": 96.0,
+   "end": 102.0
+  },
+  {
+   "index": 4594,
+   "song_id": "ad97542acfaa9e62da673f278a1b09ad",
+   "start": 124.8,
+   "end": 134.4
+  },
+  {
+   "index": 4623,
+   "song_id": "adcab44a90461b36cbdf0da45c6063e7",
+   "start": 35.41,
+   "end": 39.344
+  },
+  {
+   "index": 4642,
+   "song_id": "aeed6a5f3c28a1edfc39d89761700c49",
+   "start": 121.263,
+   "end": 131.368
+  },
+  {
+   "index": 4680,
+   "song_id": "b3499b2555cb865d0f75e56f15353c69",
+   "start": 22.3,
+   "end": 27.875
+  },
+  {
+   "index": 4718,
+   "song_id": "b4e8588663e493b4f0fd9c1fd832b76b",
+   "start": 13.241,
+   "end": 19.862
+  },
+  {
+   "index": 4752,
+   "song_id": "b5db0015021f33aba37fce031c6e5e54",
+   "start": 82.286,
+   "end": 89.143
+  },
+  {
+   "index": 4792,
+   "song_id": "b83ca358efc16d738f20058f7e4eda98",
+   "start": 118.154,
+   "end": 125.538
+  },
+  {
+   "index": 4822,
+   "song_id": "b9f4b53fdd79f3e45f0207c705799dc3",
+   "start": 32.251,
+   "end": 34.938
+  },
+  {
+   "index": 4844,
+   "song_id": "be8a9f7c6b2f76fc9d54794e2cb729e2",
+   "start": 17.143,
+   "end": 20.571
+  },
+  {
+   "index": 4915,
+   "song_id": "bf5fbb8243e15129fab4e1a7af09d374",
+   "start": 136.0,
+   "end": 144.0
+  },
+  {
+   "index": 4967,
+   "song_id": "c101ea3a78569b8989be560295876c2f",
+   "start": 138.462,
+   "end": 143.077
+  },
+  {
+   "index": 5023,
+   "song_id": "c1bb3cfd6c079356c08bcabd70742894",
+   "start": 192.0,
+   "end": 199.68
+  },
+  {
+   "index": 5067,
+   "song_id": "c4694c5de6f4f9447e7f101951a1acb3",
+   "start": 135.0,
+   "end": 140.0
+  },
+  {
+   "index": 5138,
+   "song_id": "c50151f424963d3a103c8e150bde25f5",
+   "start": 99.097,
+   "end": 105.29
+  },
+  {
+   "index": 5168,
+   "song_id": "c65f89ba7dd1439cc447e0edc7006dc5",
+   "start": 143.448,
+   "end": 154.483
+  },
+  {
+   "index": 5206,
+   "song_id": "c93dd7d0898d21fed49a49a9adb1172a",
+   "start": 68.571,
+   "end": 75.429
+  },
+  {
+   "index": 5237,
+   "song_id": "cdbf84ecffc3f9b7ec06bc76abcdaa2c",
+   "start": 115.2,
+   "end": 121.6
+  },
+  {
+   "index": 5275,
+   "song_id": "ce7235deddf519cc4cf4c19ed9c6a265",
+   "start": 102.4,
+   "end": 108.8
+  },
+  {
+   "index": 5308,
+   "song_id": "cfccf5525ab892183bbe87daebcd0f71",
+   "start": 61.714,
+   "end": 68.571
+  },
+  {
+   "index": 5346,
+   "song_id": "d15edb6379f384fdef84d5ef50198db5",
+   "start": 74.805,
+   "end": 87.273
+  },
+  {
+   "index": 5373,
+   "song_id": "d41b8c9f84762423f97838f67e303311",
+   "start": 71.111,
+   "end": 80.0
+  },
+  {
+   "index": 5438,
+   "song_id": "d680ed9c4e81211f9b90217acfa309f6",
+   "start": 128.0,
+   "end": 136.533
+  },
+  {
+   "index": 5487,
+   "song_id": "d8c3c430ce70bb26a9bf9e47164b9649",
+   "start": 88.0,
+   "end": 96.0
+  },
+  {
+   "index": 5528,
+   "song_id": "d97149928659d8f613f142411862e253",
+   "start": 28.8,
+   "end": 38.4
+  },
+  {
+   "index": 5555,
+   "song_id": "dbef7e691c5eafd37ff7f8e85a094304",
+   "start": 96.0,
+   "end": 108.0
+  },
+  {
+   "index": 5601,
+   "song_id": "dde7dfaf0616ce1d1d0eea965925b287",
+   "start": 81.127,
+   "end": 85.634
+  },
+  {
+   "index": 5666,
+   "song_id": "dfe138f3be71f5b04da6fb16d150f697",
+   "start": 104.854,
+   "end": 108.35
+  },
+  {
+   "index": 5719,
+   "song_id": "e0f0c80f10e58cfedbc4f61dc4161adb",
+   "start": 18.462,
+   "end": 27.692
+  },
+  {
+   "index": 5726,
+   "song_id": "e5af09ede37c8fb7fbb3c41c809c75b1",
+   "start": 40.0,
+   "end": 48.0
+  },
+  {
+   "index": 5759,
+   "song_id": "e7827ee86d197d761b8b576ef5c5667c",
+   "start": 54.857,
+   "end": 64.0
+  },
+  {
+   "index": 5779,
+   "song_id": "eacb8c0a68f4bb3005169a22a3035fb1",
+   "start": 140.917,
+   "end": 149.725
+  },
+  {
+   "index": 5891,
+   "song_id": "ecb1468806d41ef3e9fccba016f0be7d",
+   "start": 81.667,
+   "end": 83.333
+  },
+  {
+   "index": 5944,
+   "song_id": "ed5f7c71386eec01e3ae771e27a844e3",
+   "start": 20.87,
+   "end": 31.304
+  },
+  {
+   "index": 5979,
+   "song_id": "f0cf22e7d09c9cf0b4431f783e987ca9",
+   "start": 81.231,
+   "end": 88.615
+  },
+  {
+   "index": 6030,
+   "song_id": "f12e80b5061478bb95e1435464c94041",
+   "start": 72.072,
+   "end": 74.955
+  },
+  {
+   "index": 6106,
+   "song_id": "f2a88666d6a9cf6dd4320b48dca5d348",
+   "start": 90.947,
+   "end": 96.0
+  },
+  {
+   "index": 6152,
+   "song_id": "f52d2cd98200cc5b447161c153256661",
+   "start": 20.87,
+   "end": 31.304
+  },
+  {
+   "index": 6187,
+   "song_id": "f8161d263785891fa63c15e06d47abaf",
+   "start": 106.667,
+   "end": 113.778
+  },
+  {
+   "index": 6232,
+   "song_id": "faaf5e1861e80534dd7b77864390c135",
+   "start": 38.919,
+   "end": 45.405
+  },
+  {
+   "index": 6286,
+   "song_id": "fc26ea4b40490ff563b78abe4075b668",
+   "start": 21.176,
+   "end": 24.706
+  },
+  {
+   "index": 6320,
+   "song_id": "fd1185c0bbfd323879b00c5bf2d19edb",
+   "start": 132.923,
+   "end": 147.692
+  },
+  {
+   "index": 6368,
+   "song_id": "fdcbb1da51aa36139839e21ead00b7e1",
+   "start": 70.588,
+   "end": 84.706
+  },
+  {
+   "index": 6387,
+   "song_id": "ff132d7174f4b26733d66ea92334334b",
+   "start": 48.0,
+   "end": 56.0
+  }
+ ]
+}

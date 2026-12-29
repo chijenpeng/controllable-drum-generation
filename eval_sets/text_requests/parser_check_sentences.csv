@@ -1,0 +1,21 @@
+﻿id,context,sentence,timekeeper,subdivision,density,intensity,crashes,fills,groove,feel,note
+1,這段是安靜的前奏，鼓要壓到幾乎聽不到。,這段是安靜的前奏，鼓要幾乎聽不到。,,,,1,,,,,
+2,最後一次副歌，鼓要打到最大力。,最後一次副歌，鼓要打到最大力。,,,,5,,,,,
+3,你聽膩了 hi-hat 的聲音，想換成 ride 來打穩定的拍子。,前面HIHAT 打太多了，想換成 ride 來打節奏。,ride,,,,,,,,
+4,這 4 小節後面要進副歌，希望鼓在最後帶一下。,這 4 小節後面要進副歌，希望鼓在最後加一點過門。,,,,,,3,,,
+5,段落結尾不要有任何鼓的轉場，直接穩穩接下去。,這段結尾不要有過門，直接接下去。,,,,,,1,,,
+6,你嫌那種「鏘」一聲的重音鈸太吵，這段一下都不要。,CRASH 太多了，這段不要有CRASH,,,,,1,,,,
+7,想要很熱鬧，那種「鏘」的重音鈸每小節都要有。,這段比較激昂，可以放多一點CRASH,,,,,3,,,,
+8,重音鈸只要在這段開頭敲一下就好。,CRASH只要在這段第一個點下就好,,,,,2,,,,
+9,大鼓、小鼓越少越好，留很多空間給歌手。,鼓點少一點，留多一點空間給其他樂器,,,2,,,,,,density changed from 1 to 2 before any parse result was seen (the sentence uses a comparative)
+10,大鼓、小鼓要打得很滿、很忙。,鼓打得滿一點,,,4,,,,,,density changed from 5 to 4 before any parse result was seen (the sentence uses a comparative)
+11,速度不變，但想讓節奏感覺慢一半：小鼓重音從第 2、4 拍移到第 3 拍。,速度不變，但打HALF TIME,,,,,,,,half-time,
+12,想要一長一短、會搖的那種 shuffle 節奏。,打SHuFFLE節奏,,,,,,,shuffle,,
+13,hi-hat 要打得很碎，每一拍打四下。,打16BEAT HIHAT,hihat,16th,,,,,,,
+14,打拍子的 hi-hat 要打開，聲音髒一點、吵一點。,HIHAT用 Open HIHAT,open_hh,,,,,,,,
+15,不要用任何鈸或 hi-hat 打穩定的拍子，只留大鼓和小鼓。,不要用任何鈸或 hi-hat 打節奏，只留大鼓和小鼓。,none,,,,,,,,
+16,主歌：輕一點，用合起來的 hi-hat 每拍打兩下，結尾不要轉場。,鼓輕一點，close hihat 8beat，結尾不要過門。,hihat,8th,,2,,1,,,
+17,副歌：大聲一點，重音鈸每小節都敲，最後帶進下一段。,鼓大聲一點，crash每小節都打，最後打過門。,,,,4,3,3,,,
+18,用 ride 每拍打一下，大鼓小鼓維持最基本的節奏。,用 ride打4BEAT節奏，大鼓小鼓維持最基本的節奏。,ride,quarter,2,,,,,,
+19,想要像 Coldplay 那種感覺的鼓。,想要像 Coldplay 那種感覺的鼓。,,,,,,,,,
+20,鼓要更有感情一點，聽起來更溫暖。,鼓要更有感情一點，聽起來更溫暖。,,,,,,,,,

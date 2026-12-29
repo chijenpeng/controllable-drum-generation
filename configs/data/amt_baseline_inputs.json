@@ -1,0 +1,92 @@
+{
+  "purpose": "Inputs of the untagged baselines (window build, base-model revisions, data checksums), pinned before the learning-rate sweep.",
+  "pinned_at": "2026-10-21",
+  "base_models": {
+    "midi_llm": {
+      "repo": "slseanwu/MIDI-LLM_Llama-3.2-1B",
+      "revision": "8b82ab9ec144348900e9ea4623b123e0b12f60b3",
+      "attn_implementation": "sdpa"
+    },
+    "amt": {
+      "repo": "stanford-crfm/music-medium-800k",
+      "revision": "93b6eb7e09bad33be6cb2ebd50ce5279cbfde7f6",
+      "attn_implementation": "eager (required: scale_attn_by_inverse_layer_idx)",
+      "lm_head": "untied on load, initialised from the input embedding"
+    }
+  },
+  "datasets": {
+    "gigamidi20k_4bar_untagged": {
+      "split": "train",
+      "build": "build_dataset.py --source midi-dir --window-bars 4 --hop-bars 4 --align-bars --max-events 320 --drum-map kit --controls --root data/raw/gigamidi/train20k --split-rule train",
+      "segments": 468207,
+      "songs": 21629,
+      "window_audit": {
+        "candidate": 529107,
+        "incomplete_tail": 21532,
+        "overflow_reduced": 43464,
+        "overflow_discarded": 188,
+        "content_filtered": 60712,
+        "kept": 468207
+      },
+      "v2tags_sha256": "415f6a091f6c888ecd8b218d5e81b2249efb9fc17f48d15f4f8c0d7e6fdd435b",
+      "sha256": {
+        "train.jsonl": "c175d5f5191106b9fff4b3f49ea5492ff09d9885394f4755ebf530932b76f95e",
+        "stats.json": "b7eb13d46011e79a654c423c24f244ec1a2812281afb9cc3e3fe92dd23302a7d"
+      },
+      "token_budget": {
+        "budget": 1024,
+        "over_budget": 3,
+        "p50": 499,
+        "p90": 940,
+        "p99": 961,
+        "max": 1102,
+        "note": "the 3 over-budget windows are truncated identically for both backbones by max_midi_tokens"
+      }
+    },
+    "gigamidi_val300_4bar_untagged": {
+      "split": "validation",
+      "segments": 6395,
+      "songs": 294,
+      "window_audit": {
+        "candidate": 7145,
+        "incomplete_tail": 288,
+        "overflow_reduced": 512,
+        "overflow_discarded": 0,
+        "content_filtered": 750,
+        "kept": 6395
+      },
+      "token_budget": {
+        "budget": 1024,
+        "over_budget": 0,
+        "p50": 460,
+        "p90": 910,
+        "p99": 961,
+        "max": 973
+      },
+      "v2tags_sha256": "12b5190478fa7000331f293799702a45b71481920e8ffbfc61dfac8304848c7c",
+      "sha256": {
+        "validation.jsonl": "339b5311f54ddf83b7f585cf3b164b0e7e26beddb2de87c72b89f36de080d429",
+        "stats.json": "00067d21692e58ba2737122f64d5f348f58c25dd4f0ddfb900e334b8df21d2f3"
+      }
+    }
+  },
+  "song_subsets": {
+    "manifests/train_songs_5pct.json": {
+      "fraction": 0.05,
+      "selection_seed": 0,
+      "selected_songs": 1081,
+      "segments": 23180,
+      "sha256": "9fb754ced1e4c47ea8bec57c0a5b071e1e20806041563e11393992bcaebebba1"
+    }
+  },
+  "learning_rate_sweep": {
+    "grid": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "fraction": 0.05,
+    "seed": 0,
+    "selection": "lowest best eval loss (summary.json eval.eval_loss), per backbone"
+  }
+}

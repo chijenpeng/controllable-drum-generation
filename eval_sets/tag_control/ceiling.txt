@@ -1,0 +1,10 @@
+60 frozen windows; share of cases where the scorer reads the truth (truth None left out)
+tag            splice own     loop own  splice cross   loop cross
+crashes       98.3% n=60   95.0% n=60    94.6% n=56   96.4% n=56 
+density      100.0% n=58   93.1% n=58    81.5% n=54   92.6% n=54 
+intensity    100.0% n=60   96.7% n=60   100.0% n=56   96.4% n=56 
+fills        100.0% n=56   89.3% n=56    78.8% n=52   90.4% n=52 
+feel         100.0% n=34   97.1% n=34    91.2% n=34   97.1% n=34 
+subdivision  100.0% n=44  100.0% n=44    85.4% n=41  100.0% n=41 
+timekeeper   100.0% n=58  100.0% n=58    94.4% n=54  100.0% n=54 
+groove       100.0% n=45   68.9% n=45    56.1% n=41   73.2% n=41 

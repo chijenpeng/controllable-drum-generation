@@ -1,0 +1,71 @@
+{
+  "split": "val300",
+  "files": 300,
+  "limit": null,
+  "workers": 12,
+  "wall_s": 24.9,
+  "status": {
+    "ok": 299,
+    "no_drums": 1
+  },
+  "songs_with_windows": 294,
+  "windows": 6395,
+  "window_audit": {
+    "candidate": 7145,
+    "incomplete_tail": 288,
+    "overflow_reduced": 512,
+    "overflow_discarded": 0,
+    "content_filtered": 750,
+    "kept": 6395
+  },
+  "manifest": {
+    "songs": 294,
+    "segments": 6395,
+    "window_audit": {
+      "candidate": 7145,
+      "incomplete_tail": 288,
+      "overflow_reduced": 512,
+      "overflow_discarded": 0,
+      "content_filtered": 750,
+      "kept": 6395
+    },
+    "sha256": "339b5311f54ddf83b7f585cf3b164b0e7e26beddb2de87c72b89f36de080d429",
+    "token_budget": {
+      "budget": 1024,
+      "over_budget": 0,
+      "p50": 460,
+      "p90": 910,
+      "p99": 961,
+      "max": 973
+    }
+  },
+  "sha256": {
+    "gigamidi22k_4bar_gateb/validation.jsonl": "339b5311f54ddf83b7f585cf3b164b0e7e26beddb2de87c72b89f36de080d429",
+    "gigamidi22k_4bar_v2tags/validation.jsonl": "12b5190478fa7000331f293799702a45b71481920e8ffbfc61dfac8304848c7c"
+  },
+  "match": {
+    "sha256": true,
+    "songs": true,
+    "windows": true,
+    "window_audit": true
+  },
+  "label_error_songs": 0,
+  "label_error_windows": 0,
+  "window_label_errors": 0,
+  "tokens_flag_plus_music": {
+    "p50": 460,
+    "p90": 910,
+    "p99": 961,
+    "max": 973,
+    "over_1012": 0,
+    "over_1024": 0
+  },
+  "prefix_id_hits": 0,
+  "song_time_s": {
+    "build_max": 1.364,
+    "build_mean": 0.356,
+    "post_max": 1.452,
+    "post_mean": 0.431,
+    "build_over_120s": []
+  }
+}

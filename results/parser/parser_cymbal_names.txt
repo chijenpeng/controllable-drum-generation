@@ -1,0 +1,31 @@
+Parser check: cymbals in the Chinese test sentences named in English
+Parser Qwen/Qwen3-4B-Instruct-2507@cdbee75f/p6, model: re-cut AMT-Tag (11,000 steps). The frozen request tables and the numbers in parser_route_summary.txt are unchanged.
+A request that uses a rewritten sentence, same window and seed: if its parse now gives the perfect parser's request, the perfect-parser run's output is reused (the original evaluation shares them the same way);
+if the request did not change, the original output is reused; otherwise it is generated again with the settings of the original p6 run (table in eval_sets/tag_control_text_cymbals/).
+
+Rewritten sentences (腳踏鈸 → hi-hat, 疊音鈸 → ride, 碎音鈸 → crash; nothing else changed); hits = windows that actually play the requested value, perfect parser / p6 original / p6 rewritten:
+  [timekeeper=hihat] 腳踏鈸踩緊，拍子就打在上面 → hi-hat 踩緊，拍子就打在上面
+      original: wrong {"timekeeper": "tom", "subdivision": "quarter"}
+      rewritten: extra {"timekeeper": "hihat", "subdivision": "quarter"}
+      hits 15 / 4 / 13 (15 windows)
+  [timekeeper=ride] 疊音鈸那片拿來打拍子 → ride 那片拿來打拍子
+      original: wrong {"timekeeper": "hihat"}
+      rewritten: exact {"timekeeper": "ride"}
+      hits 12 / 0 / 12 (15 windows)
+  [timekeeper=crash] 拍子改在碎音鈸上走，糊一點沒關係 → 拍子改在 crash 上走，糊一點沒關係
+      original: wrong {"timekeeper": "hihat", "subdivision": "quarter", "density": 2}
+      rewritten: extra {"timekeeper": "crash", "density": 2}
+      hits 7 / 0 / 8 (15 windows)
+  [crashes=2] 開頭點一下碎音鈸，後面就不用了 → 開頭點一下 crash，後面就不用了
+      original: wrong {"crashes": 1}
+      rewritten: exact {"crashes": 2}
+      hits 11 / 1 / 11 (15 windows)
+
+Test sentences: 104; exact 75 → 77, requested tag correct 83 → 87
+Requests using rewritten sentences: 60 (15 windows per sentence): 30 reuse the perfect parser's output, 0 unchanged, 30 generated again
+
+Hits and paired differences (window by window; bootstrap over windows, 10000 resamples, 95% interval; the original-sentence column equals "p6 − perfect" in parser_route_summary.txt):
+  tag             perfect    p6 orig     p6 new             p6 orig − perfect              p6 new − perfect
+  timekeeper      217/360    146/360    175/360       -0.197 [-0.256, -0.142]       -0.117 [-0.150, -0.083]
+  crashes         131/180    114/180    124/180       -0.094 [-0.150, -0.044]       -0.039 [-0.067, -0.017]
+  all            857/1560   739/1560   778/1560       -0.076 [-0.097, -0.055]       -0.051 [-0.066, -0.036]

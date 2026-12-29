@@ -1,0 +1,41 @@
+# Masked v1 training arms: all continue from the v0 checkpoint (init_from) with a fresh optimizer (AdamW state is NOT
+# restored: arm B adds parameters, so for a like-for-like comparison every arm restarts the optimizer) and a new
+# schedule: 300 warmup steps to lr 1e-4, cosine to 5% over train.steps. Same data order (seed 1000), same config except
+# the arm change:
+#   cont  plain continuation (control)         [this file]
+#   film  --set model.film=true train.film_lr_mult=3
+#   align --set align={frac:0.5,rounds:4,ckpt:<v0 best.pt>}
+#   both  film + align
+# output_dir / train.steps are overridden on the command line (--set). Validation = tune songs only
+# (val_subset), so best.pt / val losses never touch the holdout songs; arms are evaluated at last.pt (end of schedule).
+data_dir: data/recut_v0/grid_centred_mmap/train
+val_data_dir: data/recut_v0/grid_centred_mmap/val
+train_split: train
+val_split: validation
+output_dir: outputs/masked_v1_cont
+grid_shift: 0.5
+init_from: outputs/masked_v0_real/best.pt
+val_subset: {split_file: data/recut_v0/val/val_song_split.json, which: tune}
+
+model: {n_layers: 8, d_model: 384, n_heads: 6, ffn_mult: 4, dropout: 0.1}
+masking: {p_full: 0.10, ratio_jitter: 0.1}
+tags: {p_drop_all: 0.10, p_drop_field: 0.05}
+loss: {pos_weight: 1.0, w_vel: 1.0, w_off: 1.0}
+
+train:
+  batch_size: 128
+  steps: 12000
+  lr: 1.0e-4
+  min_lr_ratio: 0.05
+  warmup: 300
+  weight_decay: 0.01
+  grad_clip: 1.0
+  bf16: true
+  eval_every: 1000
+  eval_windows: 4548
+  save_every: 1000
+  log_every: 50
+  num_workers: 4
+  seed: 1000
+
+sample: {sampler: balanced, steps: 8, hit_rule: sample, vel_rule: argmax, guidance_scale: 1.0}

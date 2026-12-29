@@ -1,0 +1,227 @@
+{
+  "validation.jsonl": {
+    "lines": 6395,
+    "lines_with_tags_changed": 6245,
+    "windows_without_any_drum_tag": 2,
+    "violations": {},
+    "sha256": {
+      "gigamidi22k_4bar_gateb/validation.jsonl": "339b5311f54ddf83b7f585cf3b164b0e7e26beddb2de87c72b89f36de080d429",
+      "gigamidi22k_4bar_v2tags/validation.jsonl": "12b5190478fa7000331f293799702a45b71481920e8ffbfc61dfac8304848c7c"
+    },
+    "distribution": {
+      "crashes": {
+        "none_rate": 0.0031,
+        "values": {
+          "1": 3640,
+          "2": 1153,
+          "3": 1582
+        },
+        "none": 20
+      },
+      "density": {
+        "none_rate": 0.0328,
+        "values": {
+          "1": 1089,
+          "2": 1397,
+          "3": 2069,
+          "4": 930,
+          "5": 700
+        },
+        "none": 210
+      },
+      "fills": {
+        "none_rate": 0.0427,
+        "values": {
+          "1": 4565,
+          "2": 25,
+          "3": 1532
+        },
+        "none": 273
+      },
+      "intensity": {
+        "none_rate": 0.0033,
+        "values": {
+          "1": 819,
+          "2": 2437,
+          "3": 761,
+          "4": 843,
+          "5": 1514
+        },
+        "none": 21
+      },
+      "feel": {
+        "none_rate": 0.336,
+        "values": {
+          "half-time": 569,
+          "normal": 3677
+        },
+        "none": 2149
+      },
+      "groove": {
+        "none_rate": 0.2829,
+        "values": {
+          "shuffle": 191,
+          "straight": 3951,
+          "swing": 76,
+          "triplet": 368
+        },
+        "none": 1809
+      },
+      "subdivision": {
+        "none_rate": 0.2249,
+        "values": {
+          "16th": 670,
+          "8th": 2649,
+          "quarter": 1638
+        },
+        "none": 1438
+      },
+      "timekeeper": {
+        "none_rate": 0.0328,
+        "values": {
+          "crash": 371,
+          "hihat": 3726,
+          "none": 631,
+          "open_hh": 486,
+          "ride": 768,
+          "tom": 203
+        },
+        "none": 210
+      },
+      "genre": {
+        "none_rate": 0.6432,
+        "values": {
+          "blues": 20,
+          "classical": 18,
+          "country": 193,
+          "electronic": 463,
+          "funk": 44,
+          "hip hop": 21,
+          "metal": 71,
+          "pop": 95,
+          "reggae": 91,
+          "rock": 1266
+        },
+        "none": 4113
+      }
+    },
+    "gateb_sha256_matches_manifest": true,
+    "ok": true
+  },
+  "train.jsonl": {
+    "lines": 468207,
+    "lines_with_tags_changed": 454998,
+    "windows_without_any_drum_tag": 10,
+    "violations": {},
+    "sha256": {
+      "gigamidi22k_4bar_gateb/train.jsonl": "c175d5f5191106b9fff4b3f49ea5492ff09d9885394f4755ebf530932b76f95e",
+      "gigamidi22k_4bar_v2tags/train.jsonl": "415f6a091f6c888ecd8b218d5e81b2249efb9fc17f48d15f4f8c0d7e6fdd435b"
+    },
+    "distribution": {
+      "crashes": {
+        "none_rate": 0.0045,
+        "values": {
+          "1": 263970,
+          "2": 86300,
+          "3": 115839
+        },
+        "none": 2098
+      },
+      "density": {
+        "none_rate": 0.0301,
+        "values": {
+          "1": 82048,
+          "2": 113445,
+          "3": 142862,
+          "4": 76137,
+          "5": 39606
+        },
+        "none": 14109
+      },
+      "fills": {
+        "none_rate": 0.0557,
+        "values": {
+          "1": 325871,
+          "2": 1909,
+          "3": 114325
+        },
+        "none": 26102
+      },
+      "intensity": {
+        "none_rate": 0.0046,
+        "values": {
+          "1": 65283,
+          "2": 139251,
+          "3": 60946,
+          "4": 66031,
+          "5": 134532
+        },
+        "none": 2164
+      },
+      "feel": {
+        "none_rate": 0.3107,
+        "values": {
+          "half-time": 43236,
+          "normal": 279510
+        },
+        "none": 145461
+      },
+      "groove": {
+        "none_rate": 0.2537,
+        "values": {
+          "shuffle": 19513,
+          "straight": 308256,
+          "swing": 4926,
+          "triplet": 16717
+        },
+        "none": 118795
+      },
+      "subdivision": {
+        "none_rate": 0.2113,
+        "values": {
+          "16th": 53362,
+          "8th": 209526,
+          "quarter": 106396
+        },
+        "none": 98923
+      },
+      "timekeeper": {
+        "none_rate": 0.0301,
+        "values": {
+          "crash": 12153,
+          "hihat": 284634,
+          "none": 46139,
+          "open_hh": 39240,
+          "ride": 60412,
+          "tom": 11520
+        },
+        "none": 14109
+      },
+      "genre": {
+        "none_rate": 0.6303,
+        "values": {
+          "blues": 1104,
+          "classical": 3153,
+          "country": 12791,
+          "electronic": 33992,
+          "folk": 314,
+          "funk": 1437,
+          "hip hop": 1817,
+          "jazz": 3680,
+          "latin": 2456,
+          "metal": 11947,
+          "pop": 18540,
+          "punk": 362,
+          "r&b": 214,
+          "reggae": 1789,
+          "rock": 76539,
+          "soul": 2980
+        },
+        "none": 295092
+      }
+    },
+    "gateb_sha256_matches_manifest": true,
+    "ok": true
+  },
+  "wall_s": 24.4
+}

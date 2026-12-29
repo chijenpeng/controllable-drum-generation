@@ -1,0 +1,72 @@
+{
+  "split": "train20k",
+  "files": 22000,
+  "limit": null,
+  "workers": 12,
+  "wall_s": 1557.7,
+  "status": {
+    "ok": 21792,
+    "no_drums": 208
+  },
+  "songs_with_windows": 21629,
+  "windows": 468207,
+  "window_audit": {
+    "candidate": 529107,
+    "incomplete_tail": 21532,
+    "overflow_reduced": 43464,
+    "overflow_discarded": 188,
+    "content_filtered": 60712,
+    "kept": 468207
+  },
+  "manifest": {
+    "songs": 21629,
+    "segments": 468207,
+    "window_audit": {
+      "candidate": 529107,
+      "incomplete_tail": 21532,
+      "overflow_reduced": 43464,
+      "overflow_discarded": 188,
+      "content_filtered": 60712,
+      "kept": 468207
+    },
+    "sha256": "c175d5f5191106b9fff4b3f49ea5492ff09d9885394f4755ebf530932b76f95e",
+    "token_budget": {
+      "budget": 1024,
+      "over_budget": 3,
+      "p50": 499,
+      "p90": 940,
+      "p99": 961,
+      "max": 1102,
+      "note": "the 3 over-budget windows are truncated identically for both backbones by max_midi_tokens"
+    }
+  },
+  "sha256": {
+    "gigamidi22k_4bar_gateb/train.jsonl": "c175d5f5191106b9fff4b3f49ea5492ff09d9885394f4755ebf530932b76f95e",
+    "gigamidi22k_4bar_v2tags/train.jsonl": "415f6a091f6c888ecd8b218d5e81b2249efb9fc17f48d15f4f8c0d7e6fdd435b"
+  },
+  "match": {
+    "sha256": true,
+    "songs": true,
+    "windows": true,
+    "window_audit": true
+  },
+  "label_error_songs": 0,
+  "label_error_windows": 0,
+  "window_label_errors": 0,
+  "tokens_flag_plus_music": {
+    "p50": 499,
+    "p90": 940,
+    "p99": 961,
+    "max": 1102,
+    "over_1012": 4,
+    "over_1024": 3
+  },
+  "prefix_id_hits": 0,
+  "song_time_s": {
+    "build_max": 3.517,
+    "build_mean": 0.389,
+    "post_max": 4.308,
+    "post_mean": 0.461,
+    "build_over_120s": []
+  }
+}

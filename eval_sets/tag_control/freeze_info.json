@@ -1,0 +1,73 @@
+{
+ "rule": "Clean windows only, about 60 songs: val300 songs with a clean window (exactly 4 real bars and a start within\n30 ms of a bar line; runs/data_prep/val_clean_windows.json), minus the 7 songs whose artist and title match a training\nsong; per song the clean window nearest the middle of the song's windows; 60 songs evenly spaced over the file.\n\nRequests: per tag, every value; the other fields keep the window's true values: tempo, time signature, instruments, the\nother tags and genre. Values: crashes 1-3, density 1-5, intensity 1-5, feel normal / half-time, subdivision quarter /\n8th / 16th, timekeeper all 6, fills {1, 3} (binary); groove is not requested. timekeeper=none also leaves subdivision\nout. The request for a tag's true value is the window's full prompt, shared by all tags. One sampling seed per window,\n1000 x window number, for all its requests. Sampling: top-p 0.98, temperature 1, at most 600 drum events, kit ids, body\n<= 1012 tokens; it stops half a 16th before the window end.",
+ "n_windows": 60,
+ "n_songs": 60,
+ "n_generations": 1250,
+ "excluded_duplicate_songs": [
+  "047086126e34829624c7efac337cccf5",
+  "343cb1e13c75b0b9d48513cbe3eb9e3c",
+  "3f6d79123b8683af2fd799b8c9997c3c",
+  "8ee48485395d835844fa4567d0994626",
+  "a723f43556cfd119e3557ce9938f6a31",
+  "d26502ef3a8d86f580b3288c32ee636b",
+  "ed0a76116e5dba2203f6eb590c7c5c07"
+ ],
+ "sampling": {
+  "top_p": 0.98,
+  "temperature": 1.0,
+  "max_events": 600,
+  "max_body_tokens": 1012,
+  "kit": true,
+  "allow_eos": false
+ },
+ "tag_requests": {
+  "crashes": [
+   1,
+   2,
+   3
+  ],
+  "density": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "intensity": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "fills": [
+   1,
+   3
+  ],
+  "feel": [
+   "normal",
+   "half-time"
+  ],
+  "subdivision": [
+   "quarter",
+   "8th",
+   "16th"
+  ],
+  "timekeeper": [
+   "hihat",
+   "open_hh",
+   "ride",
+   "crash",
+   "tom",
+   "none"
+  ]
+ },
+ "val_sha256": "12b5190478fa7000331f293799702a45b71481920e8ffbfc61dfac8304848c7c",
+ "clean_windows_sha256": "2cd383ec225fc8a9cada6d1fd75e50f185694a9c1bbb27772104ddeea2af0219",
+ "drum_labels_sha256": "8643ae8565f01c606640e1f6547b089871412267d4caeef182c3da94130dbb61",
+ "requests_sha256": "e85608e65c529f6c198940c6068c21d4aece9d15423f4032aca8726d84d60954",
+ "flags": {
+  "rare_meter": 4,
+  "tempo_200_plus": 1
+ }
+}

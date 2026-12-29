@@ -1,0 +1,14 @@
+{
+ "adapter": "checkpoints/midillm",
+ "segments": "data/processed/gigamidi_val300_4bar_dl/validation.jsonl",
+ "table": "eval_sets/tag_control",
+ "sampling": {
+  "top_p": 0.98,
+  "temperature": 1.0,
+  "max_events": 600,
+  "max_body_tokens": 1012,
+  "kit": true,
+  "allow_eos": false
+ },
+ "stop_rule": "half16"
+}

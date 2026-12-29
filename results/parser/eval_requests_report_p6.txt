@@ -1,0 +1,80 @@
+Parse results on the parser-route sentences (parser Qwen/Qwen3-4B-Instruct-2507@cdbee75f/p6)
+Sentences: eval_sets/text_requests/eval_requests.json (test set: never used to tune a prompt), 7 tags, 26 requested values x 4 sentences (2 each in English and Chinese). Written by a separate author who had not seen the parser prompt.
+Each sentence asks for one thing. Categories: exact = only that tag is set, with the right value; extra = that tag is right, but tags the sentence does not mention are set too; wrong = that tag has another value; missed = that tag is left empty.
+
+All 104 sentences: exact 75 (72%), extra 8 (8%), wrong 15 (14%), missed 6 (6%)
+
+  English, 52 sentences: exact 40, extra 3, wrong 6, missed 3
+  Chinese, 52 sentences: exact 35, extra 5, wrong 9, missed 3
+
+Per tag (sentences):
+  tag              exact     extra     wrong    missed
+  crashes             10         0         1         1
+  density             13         2         4         1
+  intensity           15         2         3         0
+  fills                8         0         0         0
+  feel                 8         0         0         0
+  subdivision          8         1         1         2
+  timekeeper          13         3         6         2
+
+Extra tags set: subdivision 3, intensity 3, density 2, groove 1, feel 1, timekeeper 1, fills 1
+
+Sentences that are not exact:
+  [timekeeper=hihat] wrong: 腳踏鈸踩緊，拍子就打在上面
+      parsed as {"timekeeper": "tom", "subdivision": "quarter"}
+  [timekeeper=open_hh] extra: Open up the hi-hat and keep time on it.
+      parsed as {"timekeeper": "open_hh", "subdivision": "quarter"}
+  [timekeeper=open_hh] wrong: hi-hat 別踩死，開著打拍子
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [timekeeper=ride] wrong: Could you switch the time over to that big cymbal on your right?
+      parsed as {"timekeeper": "crash"}
+  [timekeeper=ride] wrong: 疊音鈸那片拿來打拍子
+      parsed as {"timekeeper": "hihat"}
+  [timekeeper=crash] wrong: 這段 crash 當 ride 打
+      parsed as {"timekeeper": "ride", "crashes": 1}
+  [timekeeper=crash] wrong: 拍子改在碎音鈸上走，糊一點沒關係
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter", "density": 2}
+  [timekeeper=tom] extra: How about carrying the pulse on the toms?
+      parsed as {"timekeeper": "tom", "subdivision": "quarter"}
+  [timekeeper=tom] extra: 落地鼓穩穩地帶著走
+      parsed as {"timekeeper": "tom", "subdivision": "quarter", "density": 2, "intensity": 3, "groove": "straight", "feel": "normal"}
+  [timekeeper=none] missed: Drop the time-keeping on top; kick and snare can carry it.
+      parsed as {}
+  [timekeeper=none] missed: 拍子不用鈸來帶，大鼓小鼓自己撐
+      parsed as {"density": 2}
+  [subdivision=quarter] missed: For your time, just play the beats, no subdividing.
+      parsed as {"timekeeper": "none", "density": 2}
+  [subdivision=quarter] extra: 跟著 click 一拍一下，不要切細
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [subdivision=8th] missed: 拍子照 1 and 2 and 那樣走
+      parsed as {"groove": "shuffle", "feel": "normal"}
+  [subdivision=16th] wrong: Count the time 'one-e-and-a' all the way through.
+      parsed as {"subdivision": "8th"}
+  [density=2] missed: Four-on-the-floor kick, please.
+      parsed as {}
+  [density=2] wrong: kick snare 走最陽春的那種
+      parsed as {"density": 1, "intensity": 1}
+  [density=3] extra: 中等密度就好，大鼓小鼓不要太空也不要太滿
+      parsed as {"density": 3, "intensity": 3}
+  [density=4] wrong: Let's get pretty busy with the kick and snare.
+      parsed as {"density": 5}
+  [density=4] wrong: Pack in plenty of kick and snare hits, but leave a little air.
+      parsed as {"density": 5, "intensity": 2}
+  [density=4] wrong: 大鼓小鼓可以打得蠻忙的
+      parsed as {"density": 5}
+  [density=4] extra: kick snare 踩多一點打多一點，但別塞爆
+      parsed as {"density": 4, "intensity": 4}
+  [intensity=1] extra: Barely touch the drums, almost a whisper.
+      parsed as {"density": 1, "intensity": 1}
+  [intensity=4] wrong: This part needs to be loud.
+      parsed as {"intensity": 5}
+  [intensity=4] wrong: Dig in and really lean on it.
+      parsed as {"intensity": 5}
+  [intensity=4] wrong: 下手重一點，打大聲
+      parsed as {"intensity": 5}
+  [intensity=5] extra: 全力去打，ff 到底
+      parsed as {"intensity": 5, "fills": 1}
+  [crashes=2] wrong: 開頭點一下碎音鈸，後面就不用了
+      parsed as {"crashes": 1}
+  [crashes=3] missed: 每一小節開頭都給我一個鈸
+      parsed as {"fills": 3}

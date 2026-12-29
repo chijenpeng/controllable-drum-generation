@@ -1,0 +1,27 @@
+{
+ "rule": "4 per requested value (2 English, 2 Chinese) for each of the 26 requested values, each set written by a\nseparate author who saw neither the parser's prompt nor another set, and frozen before any parse:\n  eval_sets/text_requests/eval_requests_dev.json  development set: prompt version p6 was written from its errors.\n  eval_sets/text_requests/eval_requests.json      test set, never used to tune a prompt. The tables are built from it.\nWindow w uses sentence w % 4 of each value, so each sentence serves 15 of the 60 windows. Each prompt version's parse of\na set is kept in <set>_parsed_<version>.jsonl.",
+ "table": "parsed requests",
+ "n_windows": 60,
+ "n_generations": 1560,
+ "parser": "Qwen/Qwen3-4B-Instruct-2507@cdbee75f/p6",
+ "prompt_same_as_oracle": 1125,
+ "parse": {
+  "exact": 1125,
+  "wrong": 225,
+  "extra": 120,
+  "missed": 90
+ },
+ "tag_control_windows_sha256": "96ce061fb783dfa73b0edd606130fb9e78cc39363de3179fa47399e42d05eb58",
+ "val_sha256": "12b5190478fa7000331f293799702a45b71481920e8ffbfc61dfac8304848c7c",
+ "sentences_sha256": "bf3f2571e64a470bb7b003120581781341bb85f6bdabad1bd29a5fcb3b99d398",
+ "parsed_sha256": "ee5c32050930afbc4bf281a616386b6d4d205ee0706aa526f80b7874d7f6f1f0",
+ "requests_sha256": "bac25713585973fb032c13671bbf3d3e620bcdcd2aab87d813613a38e27529c9",
+ "sampling": {
+  "top_p": 0.98,
+  "temperature": 1.0,
+  "max_events": 600,
+  "max_body_tokens": 1012,
+  "kit": true,
+  "allow_eos": false
+ }
+}

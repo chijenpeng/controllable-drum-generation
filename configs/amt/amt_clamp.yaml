@@ -1,0 +1,59 @@
+# AMT-CLaMP: amt_tag_earlier.yaml unchanged except output_dir. Model, data, dropout and schedule are the same as
+# AMT-Tag; the only difference is how the 8 drum tags enter the model (a CLaMP 3 text vector instead of tag ids, see
+# drumgen.amt.clamp). Train with scripts/amt/train_clamp.py. Paths are relative to the repository root.
+data_dir: data/processed/gigamidi22k_4bar_v2tags
+extra_data_dirs: []
+eval_data_dirs:
+- data/processed/gigamidi22k_4bar_v2tags
+train_split: train
+eval_split: validation
+limit_train: null
+limit_eval: 1000
+limit_eval_mode: head  # the first 1,000 windows, as in the original run
+train_song_fraction: null
+train_song_fraction_seed: 0
+train_song_manifest: null
+mode: anticipate
+max_length: 1024
+instr_drop_prob: 0.5
+attr_drop_prob: 0.3
+task_only_prob: 0.15
+prompt_style: structured
+append_eos: false
+max_midi_tokens: 1012
+backbone: amt-tag
+model_name: stanford-crfm/music-medium-800k  # revision 93b6eb7e09bad33be6cb2ebd50ce5279cbfde7f6
+dtype: bfloat16
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules:
+  - c_attn
+  - c_proj
+  - c_fc
+kit_vocab: true
+kit_init_noise: 0.01
+gradient_checkpointing: true
+attn_implementation: eager
+output_dir: runs/amt_clamp
+learning_rate: 0.0003
+num_train_epochs: 3
+max_steps: -1
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+warmup_ratio: 0.03
+weight_decay: 0.0
+lr_scheduler_type: cosine
+logging_steps: 10
+eval_steps: 500
+save_steps: 500
+save_total_limit: 3
+seed: 0
+dataloader_num_workers: 3
+report_to:
+- none
+run_name: null
+resume_from_checkpoint: null
+early_stopping_patience: 6

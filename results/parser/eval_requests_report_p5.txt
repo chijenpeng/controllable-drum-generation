@@ -1,0 +1,100 @@
+Parse results on the parser-route sentences (parser Qwen/Qwen3-4B-Instruct-2507@cdbee75f/p5)
+Sentences: eval_sets/text_requests/eval_requests.json (test set: never used to tune a prompt), 7 tags, 26 requested values x 4 sentences (2 each in English and Chinese). Written by a separate author who had not seen the parser prompt.
+Each sentence asks for one thing. Categories: exact = only that tag is set, with the right value; extra = that tag is right, but tags the sentence does not mention are set too; wrong = that tag has another value; missed = that tag is left empty.
+
+All 104 sentences: exact 65 (62%), extra 14 (13%), wrong 20 (19%), missed 5 (5%)
+
+  English, 52 sentences: exact 32, extra 6, wrong 11, missed 3
+  Chinese, 52 sentences: exact 33, extra 8, wrong 9, missed 2
+
+Per tag (sentences):
+  tag              exact     extra     wrong    missed
+  crashes              8         0         2         2
+  density              8         5         7         0
+  intensity           15         2         3         0
+  fills                6         2         0         0
+  feel                 7         1         0         0
+  subdivision          8         1         2         1
+  timekeeper          13         3         6         2
+
+Extra tags set: fills 8, subdivision 5, density 5, groove 4, timekeeper 2, intensity 1, feel 1
+
+Sentences that are not exact:
+  [timekeeper=hihat] extra: Can you play your time on the hats, clamped shut?
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [timekeeper=hihat] extra: 腳踏鈸踩緊，拍子就打在上面
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [timekeeper=open_hh] wrong: Open up the hi-hat and keep time on it.
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [timekeeper=open_hh] wrong: hi-hat 別踩死，開著打拍子
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [timekeeper=ride] wrong: Could you switch the time over to that big cymbal on your right?
+      parsed as {"timekeeper": "crash"}
+  [timekeeper=ride] wrong: 疊音鈸那片拿來打拍子
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [timekeeper=crash] wrong: 這段 crash 當 ride 打
+      parsed as {"timekeeper": "ride"}
+  [timekeeper=crash] wrong: 拍子改在碎音鈸上走，糊一點沒關係
+      parsed as {"timekeeper": "hihat", "subdivision": "16th", "density": 4}
+  [timekeeper=tom] extra: 落地鼓穩穩地帶著走
+      parsed as {"timekeeper": "tom", "subdivision": "quarter", "density": 3, "intensity": 4, "fills": 3, "groove": "straight", "feel": "normal"}
+  [timekeeper=none] missed: Drop the time-keeping on top; kick and snare can carry it.
+      parsed as {}
+  [timekeeper=none] missed: 拍子不用鈸來帶，大鼓小鼓自己撐
+      parsed as {}
+  [subdivision=quarter] missed: For your time, just play the beats, no subdividing.
+      parsed as {"timekeeper": "none", "density": 2, "fills": 1}
+  [subdivision=quarter] extra: 跟著 click 一拍一下，不要切細
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [subdivision=8th] wrong: 拍子照 1 and 2 and 那樣走
+      parsed as {"subdivision": "quarter", "density": 2, "fills": 3, "groove": "straight", "feel": "normal"}
+  [subdivision=16th] wrong: Count the time 'one-e-and-a' all the way through.
+      parsed as {"timekeeper": "hihat", "subdivision": "8th"}
+  [density=1] wrong: Leave lots of space, just two or three kick and snare hits a bar.
+      parsed as {"density": 2, "fills": 1}
+  [density=1] wrong: 留很多空，kick 跟 snare 只偶爾點一下
+      parsed as {"density": 2, "fills": 1}
+  [density=2] extra: Just give me a basic kick-snare beat.
+      parsed as {"subdivision": "quarter", "density": 2, "fills": 1}
+  [density=2] wrong: Four-on-the-floor kick, please.
+      parsed as {"subdivision": "quarter", "density": 1}
+  [density=2] extra: 打最基本的 beat 就好，大鼓小鼓不用加
+      parsed as {"density": 2, "fills": 1}
+  [density=2] wrong: kick snare 走最陽春的那種
+      parsed as {"density": 1, "intensity": 1, "fills": 1}
+  [density=3] wrong: Moderately busy kick and snare, nothing crazy.
+      parsed as {"density": 4}
+  [density=4] wrong: Let's get pretty busy with the kick and snare.
+      parsed as {"density": 5}
+  [density=4] wrong: Pack in plenty of kick and snare hits, but leave a little air.
+      parsed as {"density": 5, "intensity": 3}
+  [density=4] extra: kick snare 踩多一點打多一點，但別塞爆
+      parsed as {"density": 4, "fills": 1}
+  [density=5] extra: Cram the bar full of kicks and snares, barely any gaps.
+      parsed as {"density": 5, "fills": 1}
+  [density=5] extra: 越密越好，大鼓小鼓直接塞滿
+      parsed as {"density": 5, "fills": 1}
+  [intensity=1] extra: Barely touch the drums, almost a whisper.
+      parsed as {"density": 1, "intensity": 1, "fills": 1}
+  [intensity=2] extra: 收著打，不要太用力
+      parsed as {"density": 1, "intensity": 2, "fills": 1}
+  [intensity=4] wrong: This part needs to be loud.
+      parsed as {"intensity": 5}
+  [intensity=4] wrong: Dig in and really lean on it.
+      parsed as {"intensity": 5}
+  [intensity=4] wrong: 下手重一點，打大聲
+      parsed as {"intensity": 5}
+  [crashes=1] missed: Don't accent anything with a cymbal here.
+      parsed as {"timekeeper": "none"}
+  [crashes=2] wrong: Mark the top of the section with a single cymbal hit.
+      parsed as {"crashes": 1, "fills": 3}
+  [crashes=2] wrong: 開頭點一下碎音鈸，後面就不用了
+      parsed as {"crashes": 1, "fills": 1}
+  [crashes=3] missed: 每一小節開頭都給我一個鈸
+      parsed as {"timekeeper": "hihat", "subdivision": "quarter"}
+  [fills=1] extra: Don't set up the next part, just go straight in.
+      parsed as {"fills": 1, "groove": "straight"}
+  [fills=3] extra: Take a quick trip around the toms into the chorus.
+      parsed as {"timekeeper": "tom", "subdivision": "8th", "density": 3, "fills": 3, "groove": "triplet"}
+  [feel=normal] extra: 不要切 half-time，照一般 backbeat
+      parsed as {"density": 3, "groove": "straight", "feel": "normal"}

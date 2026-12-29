@@ -1,0 +1,18 @@
+<run_dir>/shard_reference_match: 150 windows, 89 map to the recut val grid (song_id + start <= 50 ms)
+  dstart_ms              mean -0.83919 min -45.20000 max 0.44800
+  acc_equal_frac         mean 0.99927 min 0.97052 max 1.00000
+  acc_rows_identical     mean 0.98315 min 0.56250 max 1.00000
+  step_s_maxdiff_ms      mean 1.07016 min 0.00000 max 47.86682
+  beat_s_maxdiff_ms      mean 0.00377 min 0.00000 max 0.18734
+  gold_hit_equal_frac    mean 0.99960 min 0.97301 max 1.00000
+  windows with acc fully identical: 57 of 89 | gold hit grid fully identical: 79 | tags equal: 89
+  worst 3 by acc_equal_frac: [{'k': 6, 'dstart_ms': -45.200000000022555, 'acc_equal_frac': 0.9705171130952381, 'acc_rows_identical': 0.5625, 'step_s_maxdiff_ms': 47.8668212890625, 'beat_s_maxdiff_ms': 0.18733739852905273, 'gold_hit_equal_frac': 0.9730113636363636, 'gold_hits': (57, 57), 'tags_equal': True}, {'k': 113, 'dstart_ms': -0.27199999999538704, 'acc_equal_frac': 0.9954427083333334, 'acc_rows_identical': 0.9270833333333334, 'step_s_maxdiff_ms': 0.335693359375, 'beat_s_maxdiff_ms': 0.000476837158203125, 'gold_hit_equal_frac': 1.0, 'gold_hits': (17, 17), 'tags_equal': True}, {'k': 40, 'dstart_ms': -6.736000000003628, 'acc_equal_frac': 0.9967447916666666, 'acc_rows_identical': 0.890625, 'step_s_maxdiff_ms': 7.354736328125, 'beat_s_maxdiff_ms': 0.03165006637573242, 'gold_hit_equal_frac': 1.0, 'gold_hits': (36, 36), 'tags_equal': True}]
+<run_dir>/shard_tag_control: 60 windows, 38 map to the recut val grid (song_id + start <= 50 ms)
+  dstart_ms              mean -0.03916 min -0.51200 max 0.42400
+  acc_equal_frac         mean 0.99788 min 0.96894 max 1.00000
+  acc_rows_identical     mean 0.96464 min 0.59375 max 1.00000
+  step_s_maxdiff_ms      mean 8.81799 min 0.00000 max 144.11163
+  beat_s_maxdiff_ms      mean 0.60077 min 0.00000 max 9.03374
+  gold_hit_equal_frac    mean 0.99870 min 0.98106 max 1.00000
+  windows with acc fully identical: 21 of 38 | gold hit grid fully identical: 32 | tags equal: 38
+  worst 3 by acc_equal_frac: [{'k': 19, 'dstart_ms': 0.199999999253464, 'acc_equal_frac': 0.9689360119047619, 'acc_rows_identical': 0.59375, 'step_s_maxdiff_ms': 144.11163330078125, 'beat_s_maxdiff_ms': 9.03373908996582, 'gold_hit_equal_frac': 0.9810606060606061, 'gold_hits': (51, 49), 'tags_equal': True}, {'k': 57, 'dstart_ms': 0.27999999809225073, 'acc_equal_frac': 0.9712611607142857, 'acc_rows_identical': 0.609375, 'step_s_maxdiff_ms': 144.03533935546875, 'beat_s_maxdiff_ms': 9.03373908996582, 'gold_hit_equal_frac': 0.9810606060606061, 'gold_hits': (51, 49), 'tags_equal': True}, {'k': 21, 'dstart_ms': 0.0, 'acc_equal_frac': 0.9944196428571429, 'acc_rows_identical': 0.90625, 'step_s_maxdiff_ms': 37.78076171875, 'beat_s_maxdiff_ms': 4.747003555297852, 'gold_hit_equal_frac': 0.9981060606060606, 'gold_hits': (14, 14), 'tags_equal': True}]

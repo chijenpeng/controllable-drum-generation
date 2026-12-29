@@ -1,0 +1,42 @@
+diffusion label errors 0 | identical 1,560 (window,tag,value) sets: True
+== Tag control, mean of 7
+MIDI-LLM                           +0.5709 [+0.5314,+0.6102]
+   pooled hits 893/1560 = 0.5724
+diffusion                          +0.6175 [+0.5896,+0.6444]
+   pooled hits 989/1560 = 0.6340
+MIDI-LLM - diffusion               -0.0466 [-0.0840,-0.0095]
+== Tag control, per tag
+timekeeper MIDI-LLM                +0.6139 [+0.5528,+0.6722]
+timekeeper diffusion               +0.7694 [+0.7250,+0.8111]
+timekeeper MIDI-LLM-diffusion      -0.1556 [-0.2194,-0.0889]
+subdivision MIDI-LLM               +0.5333 [+0.4444,+0.6278]
+subdivision diffusion              +0.4611 [+0.3833,+0.5444]
+subdivision MIDI-LLM-diffusion     +0.0722 [+0.0056,+0.1389]
+feel MIDI-LLM                      +0.4500 [+0.3583,+0.5417]
+feel diffusion                     +0.6750 [+0.5750,+0.7750]
+feel MIDI-LLM-diffusion            -0.2250 [-0.3167,-0.1333]
+intensity MIDI-LLM                 +0.6700 [+0.6233,+0.7167]
+intensity diffusion                +0.7433 [+0.6933,+0.7933]
+intensity MIDI-LLM-diffusion       -0.0733 [-0.1367,-0.0100]
+density MIDI-LLM                   +0.3900 [+0.3400,+0.4400]
+density diffusion                  +0.4900 [+0.4367,+0.5433]
+density MIDI-LLM-diffusion         -0.1000 [-0.1600,-0.0367]
+fills MIDI-LLM                     +0.6167 [+0.5333,+0.7000]
+fills diffusion                    +0.5833 [+0.5083,+0.6583]
+fills MIDI-LLM-diffusion           +0.0333 [-0.0750,+0.1417]
+crashes MIDI-LLM                   +0.7222 [+0.6556,+0.7833]
+crashes diffusion                  +0.6000 [+0.5444,+0.6556]
+crashes MIDI-LLM-diffusion         +0.1222 [+0.0333,+0.2111]
+== Reference match, class F1; window ids and reference hit counts identical: True
+MIDI-LLM full                      +0.5023 [+0.4619,+0.5418]
+MIDI-LLM no-tags                   +0.3422 [+0.3035,+0.3818]
+MIDI-LLM gain                      +0.1601 [+0.1226,+0.1974]
+diffusion full                     +0.5293 [+0.4955,+0.5632]
+diffusion no-tags                  +0.4008 [+0.3708,+0.4321]
+diffusion gain                     +0.1285 [+0.1048,+0.1529]
+MIDI-LLM - diffusion full          -0.0269 [-0.0602,+0.0053]
+MIDI-LLM - diffusion no-tags       -0.0586 [-0.0929,-0.0236]
+MIDI-LLM - diffusion gain          +0.0317 [-0.0087,+0.0707]
+== AMT-Tag (first run) mean7 from rounded per-tag 0.5431428571428571 halfwidth if tags independent 0.02575304618399738 if fully correlated 0.06707142857142859
+   calibration MIDI-LLM: actual 0.0394 indep 0.0271
+   calibration diffusion: actual 0.0274 indep 0.0257

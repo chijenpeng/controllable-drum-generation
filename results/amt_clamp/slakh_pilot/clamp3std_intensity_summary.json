@@ -1,0 +1,17 @@
+{
+  "run": "outputs/slakh_pilot_clamp3std",
+  "source": "clamp3",
+  "label_rule": "drum_labels",
+  "control": "intensity",
+  "n_segments": 40,
+  "accuracy": 0.335,
+  "mean_realized_by_level": {
+    "1": 2.35,
+    "2": 2.4,
+    "3": 3.425,
+    "4": 4.05,
+    "5": 3.9
+  },
+  "spearman": 0.6081945521707813,
+  "spearman_p": 1.2790545832949634e-21
+}

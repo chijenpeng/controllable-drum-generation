@@ -1,0 +1,40 @@
+# data and artifacts: never commit datasets, checkpoints or generated audio
+/data/*
+!/data/README.md
+/checkpoints/*
+!/checkpoints/README.md
+outputs/
+runs/
+wandb/
+*.pt
+*.safetensors
+*.tar.gz
+*.tar.zst
+*.sf2
+*.wav
+*.mp3
+*.mid.bak
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# notebooks / editors / os
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# local notes and server access
+/notes/
+.local/
+/soundfonts

@@ -1,0 +1,13 @@
+AMT-CLaMP - AMT-Tag: 150 paired segments from 150 songs
+  onset_f1_class       +0.006  [-0.022, +0.033]
+  onset_f1_class_macro +0.002  [-0.026, +0.032]
+  onset_f1             +0.020  [-0.005, +0.041]
+  onset_precision      +0.017  [-0.008, +0.044]
+  onset_recall         +0.011  [-0.016, +0.037]
+  f1_kick              +0.004  [-0.032, +0.038]
+  f1_snare             +0.015  [-0.034, +0.064]
+  f1_hh_closed         -0.014  [-0.055, +0.021]
+  density_ratio        -0.022  [-0.090, +0.047]
+  class_jsd            +0.010  [-0.014, +0.035]
+  groove_sim           +0.002  [-0.024, +0.029]
+  layer_acc            +0.010  [-0.036, +0.051]

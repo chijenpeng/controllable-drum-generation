@@ -1,0 +1,24 @@
+Stop rule fix (stop_ticks: stop at the first onset within half a sixteenth note of the window end) applied to the outputs of the first AMT-Tag run (2,766 steps). Per run: outputs cut, drum events removed, end piles (>= 8 events on one onset) before -> after, stop reasons before -> after; for quality runs each metric's mean over all windows before -> after.
+
+reference_match/full_tags: 33/150 outputs cut, 2529 drum events removed; piles 16 -> 0; stop {'end': 133, 'max_midi_tokens': 17} -> {'end': 148, 'max_midi_tokens': 2}
+  onset_f1_class 0.516 -> 0.549  onset_f1 0.667 -> 0.708  class_jsd 0.358 -> 0.338  groove_sim 0.566 -> 0.563  layer_acc 0.747 -> 0.749  density_ratio 1.605 -> 1.152
+
+reference_match/no_tags: 38/150 outputs cut, 2245 drum events removed; piles 14 -> 0; stop {'end': 133, 'max_midi_tokens': 17} -> {'end': 148, 'max_midi_tokens': 2}
+  onset_f1_class 0.411 -> 0.438  onset_f1 0.644 -> 0.679  class_jsd 0.462 -> 0.454  groove_sim 0.471 -> 0.469  layer_acc 0.576 -> 0.579  density_ratio 1.567 -> 1.163
+
+cfg/quality_w3: 37/150 outputs cut, 1296 drum events removed; piles 13 -> 2; stop {'end': 133, 'max_midi_tokens': 17} -> {'end': 140, 'max_midi_tokens': 10}
+  onset_f1_class 0.443 -> 0.463  onset_f1 0.615 -> 0.639  class_jsd 0.374 -> 0.363  groove_sim 0.481 -> 0.479  layer_acc 0.719 -> 0.720  density_ratio 1.488 -> 1.280
+
+cfg/quality_w7: 61/150 outputs cut, 167 drum events removed; piles 6 -> 2; stop {'end': 141, 'max_midi_tokens': 9} -> {'end': 141, 'max_midi_tokens': 9}
+  onset_f1_class 0.235 -> 0.233  onset_f1 0.453 -> 0.449  class_jsd 0.502 -> 0.502  groove_sim 0.279 -> 0.276  layer_acc 0.683 -> 0.682  density_ratio 1.227 -> 1.195
+
+cfg/quality_w3_drop-density: 33/150 outputs cut, 889 drum events removed; piles 11 -> 3; stop {'end': 137, 'max_midi_tokens': 13} -> {'end': 143, 'max_midi_tokens': 7}
+  onset_f1_class 0.473 -> 0.486  onset_f1 0.643 -> 0.659  class_jsd 0.377 -> 0.371  groove_sim 0.517 -> 0.515  layer_acc 0.745 -> 0.748  density_ratio 1.372 -> 1.258
+
+tag control: 203/1250 outputs cut, 20880 drum events removed; piles 142 -> 12; stop {'end': 1118, 'max_midi_tokens': 132} -> {'end': 1243, 'max_midi_tokens': 7}
+
+cfg/control_w3: 78/365 outputs cut, 4767 drum events removed; piles 43 -> 6; stop {'end': 320, 'max_midi_tokens': 45} -> {'end': 349, 'max_midi_tokens': 16}
+
+cfg/control_w7: 108/365 outputs cut, 363 drum events removed; piles 14 -> 6; stop {'end': 343, 'max_midi_tokens': 22} -> {'end': 344, 'max_midi_tokens': 21}
+
+cfg/control_w3_drop-density: 58/300 outputs cut, 3632 drum events removed; piles 27 -> 3; stop {'end': 266, 'max_midi_tokens': 34} -> {'end': 284, 'max_midi_tokens': 16}

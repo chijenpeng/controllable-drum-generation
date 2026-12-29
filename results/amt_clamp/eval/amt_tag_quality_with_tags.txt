@@ -1,0 +1,13 @@
+150 examples from 150 songs (95% CI: song-level bootstrap)
+  onset_f1           0.712  [0.684, 0.737]
+  onset_precision    0.728  [0.694, 0.762]
+  onset_recall       0.749  [0.720, 0.776]
+  f1_kick            0.533  [0.485, 0.576]
+  f1_snare           0.502  [0.442, 0.564]
+  f1_hh_closed       0.735  [0.684, 0.786]
+  density_ratio      1.150  [1.067, 1.239]
+  class_jsd          0.287  [0.260, 0.314]
+  groove_sim         0.581  [0.545, 0.617]
+  layer_acc          0.754  [0.708, 0.798]
+  layer_acc_within1  0.975  [0.957, 0.988]
+wrote <run_dir>/quality_amt_tag/full_tags/metrics.json

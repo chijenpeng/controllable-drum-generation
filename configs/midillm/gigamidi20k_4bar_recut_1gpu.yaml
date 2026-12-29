@@ -1,0 +1,45 @@
+# MIDI-LLM on the re-cut data (windows on true bar lines, align_score >= 0.6, docs/grid_format.md; the same windows as
+# the masked diffusion model). Accompaniment-only conditioning with the drum_labels tags, 4-bar windows, trained for one
+# epoch with early stopping (early_stopping_patience 6 = stop after 3,000 steps without a new best).
+# Effective batch size on one 12 GB GPU: 1 * 32 = 32. Paths are relative to the repository root (data/README.md).
+data_dir: data/recut_v0/train            # train_align06.jsonl: re-cut on true bar lines, songs with align_score < 0.6 dropped
+eval_data_dirs: [data/recut_v0/val]     # validation_align06.jsonl
+train_split: train_align06
+eval_split: validation_align06
+limit_eval: 1000
+mode: anticipate
+max_length: 2048
+instr_drop_prob: 0.5
+attr_drop_prob: 0.3
+task_only_prob: 0.15
+prompt_style: structured
+
+model_name: slseanwu/MIDI-LLM_Llama-3.2-1B
+dtype: bfloat16
+attn_implementation: sdpa
+gradient_checkpointing: true
+kit_vocab: true
+kit_init_noise: 0.01
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+output_dir: runs/midillm
+learning_rate: 2.0e-4
+num_train_epochs: 1
+max_steps: -1
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 32
+warmup_ratio: 0.03
+lr_scheduler_type: cosine
+logging_steps: 10
+eval_steps: 500
+save_steps: 500
+save_total_limit: 20
+early_stopping_patience: 6
+dataloader_num_workers: 3
+report_to: [none]
+seed: 0

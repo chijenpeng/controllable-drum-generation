@@ -1,0 +1,1272 @@
+[
+ {
+  "window": 0,
+  "index": 42,
+  "song_id": "0148c9c216484115f87daac532ef57db",
+  "start": 193.846,
+  "end": 203.077,
+  "bpm": 104.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "ride",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 1,
+  "index": 103,
+  "song_id": "02cc70bc89775002951193b77229b094",
+  "start": 0.0,
+  "end": 7.636,
+  "bpm": 110.0,
+  "time_signature": "7/8",
+  "tags": {
+   "crashes": 3,
+   "density": 5,
+   "feel": null,
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "open_hh",
+   "genre": null
+  },
+  "flags": [
+   "rare_meter"
+  ]
+ },
+ {
+  "window": 2,
+  "index": 202,
+  "song_id": "050b8475aa65b52b1162800e288372d4",
+  "start": 7.5,
+  "end": 15.0,
+  "bpm": 128.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 3,
+   "subdivision": "16th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 3,
+  "index": 282,
+  "song_id": "087dc2d9bfbe3c4161fb43420a47c67b",
+  "start": 132.414,
+  "end": 139.034,
+  "bpm": 145.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 4,
+  "index": 434,
+  "song_id": "0c73a4b96a0856c13dad75240f4c2174",
+  "start": 7.385,
+  "end": 14.769,
+  "bpm": 130.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 4,
+   "subdivision": "quarter",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 5,
+  "index": 502,
+  "song_id": "1192f4cf860b24b5751fb8f1c44f8119",
+  "start": 184.0,
+  "end": 192.0,
+  "bpm": 120.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 5,
+   "feel": "normal",
+   "fills": 1,
+   "groove": null,
+   "intensity": 2,
+   "subdivision": null,
+   "timekeeper": "none",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 6,
+  "index": 604,
+  "song_id": "16d282a6f9b19746f1c842bb155ef865",
+  "start": 27.273,
+  "end": 36.364,
+  "bpm": 105.6,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 5,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": null,
+   "timekeeper": "none",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 7,
+  "index": 704,
+  "song_id": "1977f7dccded0085214cc6218cc7d45c",
+  "start": 78.545,
+  "end": 87.273,
+  "bpm": 110.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 2,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 8,
+  "index": 789,
+  "song_id": "1ef56926ceb2e6df2b2d92278827adad",
+  "start": 14.4,
+  "end": 28.8,
+  "bpm": 100.0,
+  "time_signature": "6/4",
+  "tags": {
+   "crashes": 2,
+   "density": 4,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": [
+   "rare_meter"
+  ]
+ },
+ {
+  "window": 9,
+  "index": 883,
+  "song_id": "23604636a59973a425b53ebdd5562069",
+  "start": 62.118,
+  "end": 67.765,
+  "bpm": 170.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "shuffle",
+   "intensity": 2,
+   "subdivision": null,
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 10,
+  "index": 973,
+  "song_id": "2ad0f65775bbefc353a8cc9ae1fa633e",
+  "start": 129.148,
+  "end": 136.323,
+  "bpm": 66.9,
+  "time_signature": "2/4",
+  "tags": {
+   "crashes": 2,
+   "density": 4,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "16th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 11,
+  "index": 1067,
+  "song_id": "2fb1ab87aaa9d885bf7fb0766a348803",
+  "start": 72.0,
+  "end": 78.545,
+  "bpm": 110.0,
+  "time_signature": "3/4",
+  "tags": {
+   "crashes": 1,
+   "density": 1,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "quarter",
+   "timekeeper": "open_hh",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 12,
+  "index": 1168,
+  "song_id": "33318766aac3bf67838019f917ac029b",
+  "start": 110.0,
+  "end": 120.0,
+  "bpm": 96.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 2,
+   "density": 2,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 3,
+   "subdivision": "16th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 13,
+  "index": 1391,
+  "song_id": "369fe5876fd61ee551716a6ecb90c242",
+  "start": 81.702,
+  "end": 91.915,
+  "bpm": 94.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": null,
+   "intensity": 3,
+   "subdivision": "quarter",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 14,
+  "index": 1571,
+  "song_id": "3aabc9f2917c6a42c008989fb73d6814",
+  "start": 61.935,
+  "end": 74.323,
+  "bpm": 155.0,
+  "time_signature": "8/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": [
+   "rare_meter"
+  ]
+ },
+ {
+  "window": 15,
+  "index": 1699,
+  "song_id": "41d4e203855101033450670631c89d07",
+  "start": 99.048,
+  "end": 106.667,
+  "bpm": 126.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 2,
+   "density": 4,
+   "feel": "normal",
+   "fills": 1,
+   "groove": null,
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "tom",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 16,
+  "index": 1782,
+  "song_id": "46097f4003c5abfb67334fb783ad999f",
+  "start": 11.566,
+  "end": 17.349,
+  "bpm": 166.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 17,
+  "index": 1868,
+  "song_id": "4a3b9a7e630db8d5bda4705ecccbf23b",
+  "start": 78.14,
+  "end": 89.302,
+  "bpm": 86.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 4,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 18,
+  "index": 1963,
+  "song_id": "4d0a98fba4a2cb0340740410fcbab73f",
+  "start": 95.364,
+  "end": 101.722,
+  "bpm": 151.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": null,
+   "feel": null,
+   "fills": null,
+   "groove": null,
+   "intensity": 1,
+   "subdivision": null,
+   "timekeeper": null,
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 19,
+  "index": 2036,
+  "song_id": "4e45ffec4c37007f4e1400225f88dee2",
+  "start": 59.259,
+  "end": 71.111,
+  "bpm": 81.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "ride",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 20,
+  "index": 2102,
+  "song_id": "54566d3e36d99098ad4e1d1b7bd82758",
+  "start": 52.683,
+  "end": 61.463,
+  "bpm": 82.0,
+  "time_signature": "3/4",
+  "tags": {
+   "crashes": 2,
+   "density": 3,
+   "feel": null,
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 21,
+  "index": 2233,
+  "song_id": "56b2e92cbd6b0d79a8c6bfd3ed714da8",
+  "start": 78.0,
+  "end": 84.0,
+  "bpm": 160.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "half-time",
+   "fills": 1,
+   "groove": null,
+   "intensity": 5,
+   "subdivision": null,
+   "timekeeper": "none",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 22,
+  "index": 2360,
+  "song_id": "5b51cca60534bbe34b608e4109d081ef",
+  "start": 201.846,
+  "end": 206.769,
+  "bpm": 195.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 2,
+   "density": 2,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 4,
+   "subdivision": null,
+   "timekeeper": "none",
+   "genre": "funk"
+  },
+  "flags": []
+ },
+ {
+  "window": 23,
+  "index": 2476,
+  "song_id": "5f25aa2eead93735416f32d32731c79c",
+  "start": 96.0,
+  "end": 104.0,
+  "bpm": 120.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 4,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 1,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 24,
+  "index": 2579,
+  "song_id": "62760214f2f2cb8cae2fc8e0d27baa5e",
+  "start": 65.59,
+  "end": 71.553,
+  "bpm": 161.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": "country"
+  },
+  "flags": []
+ },
+ {
+  "window": 25,
+  "index": 2749,
+  "song_id": "64d952f8bf26c6dad5517dd02be6f2d6",
+  "start": 173.858,
+  "end": 181.417,
+  "bpm": 127.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": null,
+   "intensity": 1,
+   "subdivision": null,
+   "timekeeper": "none",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 26,
+  "index": 2885,
+  "song_id": "6e043da059dff9236d583ff7390a1380",
+  "start": 41.143,
+  "end": 46.286,
+  "bpm": 140.0,
+  "time_signature": "3/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 1,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 27,
+  "index": 2991,
+  "song_id": "71db370eb3020e12166b055e6cbf64e7",
+  "start": 84.48,
+  "end": 92.16,
+  "bpm": 125.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 5,
+   "feel": null,
+   "fills": 1,
+   "groove": null,
+   "intensity": 2,
+   "subdivision": null,
+   "timekeeper": "none",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 28,
+  "index": 3067,
+  "song_id": "751b76e84b53e6a760c5f0bc3c2ecfbb",
+  "start": 72.0,
+  "end": 79.2,
+  "bpm": 100.0,
+  "time_signature": "3/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 29,
+  "index": 3139,
+  "song_id": "77718bf6879c9061d788009ecc1c3c2d",
+  "start": 22.222,
+  "end": 26.667,
+  "bpm": 108.0,
+  "time_signature": "2/4",
+  "tags": {
+   "crashes": 3,
+   "density": 3,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 4,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 30,
+  "index": 3310,
+  "song_id": "7ea0e35dcca76dd85cbfda32f1e8693c",
+  "start": 77.576,
+  "end": 87.273,
+  "bpm": 99.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 1,
+   "groove": null,
+   "intensity": 2,
+   "subdivision": "quarter",
+   "timekeeper": "ride",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 31,
+  "index": 3452,
+  "song_id": "803e6b9236697cd8d6c0383efa60135d",
+  "start": 72.0,
+  "end": 80.0,
+  "bpm": 120.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 2,
+   "density": 5,
+   "feel": "normal",
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 4,
+   "subdivision": "16th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 32,
+  "index": 3554,
+  "song_id": "857e6d2060e3d5c10c24687918f617d9",
+  "start": 72.139,
+  "end": 77.688,
+  "bpm": 173.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 1,
+   "groove": null,
+   "intensity": 5,
+   "subdivision": null,
+   "timekeeper": "none",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 33,
+  "index": 3665,
+  "song_id": "88e8cc1589adb7a1addd90dbe4e09059",
+  "start": 75.429,
+  "end": 82.286,
+  "bpm": 140.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 3,
+   "density": 1,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": null,
+   "timekeeper": "none",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 34,
+  "index": 3745,
+  "song_id": "8b331d0c7af4df1cf985369fb4b74f14",
+  "start": 51.692,
+  "end": 59.077,
+  "bpm": 130.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 3,
+   "density": 2,
+   "feel": "normal",
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "quarter",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 35,
+  "index": 3875,
+  "song_id": "8f8fdeffef352cc4d76bf7436065425f",
+  "start": 128.0,
+  "end": 137.143,
+  "bpm": 105.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 2,
+   "density": 4,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 36,
+  "index": 3940,
+  "song_id": "925a54d09d348cc00f7a63cad8af208a",
+  "start": 33.103,
+  "end": 41.379,
+  "bpm": 116.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 4,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 37,
+  "index": 4013,
+  "song_id": "95fbf4b5ac71116a6b62315d456285b7",
+  "start": 62.951,
+  "end": 70.82,
+  "bpm": 122.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "shuffle",
+   "intensity": 5,
+   "subdivision": null,
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 38,
+  "index": 4220,
+  "song_id": "9acfaac0bfb32db6329734a57e81ee68",
+  "start": 153.6,
+  "end": 172.8,
+  "bpm": 50.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 3,
+   "density": 4,
+   "feel": "normal",
+   "fills": 3,
+   "groove": "triplet",
+   "intensity": 5,
+   "subdivision": null,
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 39,
+  "index": 4288,
+  "song_id": "9e4caf375a8a0f7d4209a2f6f21cc991",
+  "start": 26.556,
+  "end": 33.195,
+  "bpm": 144.6,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 4,
+   "feel": "normal",
+   "fills": null,
+   "groove": null,
+   "intensity": 1,
+   "subdivision": "quarter",
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 40,
+  "index": 4353,
+  "song_id": "a141ee90ba2d468c0309d53e1a05af82",
+  "start": 112.0,
+  "end": 120.0,
+  "bpm": 90.0,
+  "time_signature": "3/4",
+  "tags": {
+   "crashes": 2,
+   "density": 3,
+   "feel": null,
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 1,
+   "subdivision": "8th",
+   "timekeeper": "ride",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 41,
+  "index": 4450,
+  "song_id": "a6af69d59b9bfd6414a830ece9177e2e",
+  "start": 79.059,
+  "end": 90.353,
+  "bpm": 85.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 42,
+  "index": 4550,
+  "song_id": "ac2b4b584c66c1d4f8c8256a60d94010",
+  "start": 96.0,
+  "end": 102.0,
+  "bpm": 160.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 3,
+   "density": 2,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "open_hh",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 43,
+  "index": 4623,
+  "song_id": "adcab44a90461b36cbdf0da45c6063e7",
+  "start": 35.41,
+  "end": 39.344,
+  "bpm": 244.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 1,
+   "feel": null,
+   "fills": 1,
+   "groove": null,
+   "intensity": 1,
+   "subdivision": "quarter",
+   "timekeeper": "hihat",
+   "genre": "funk"
+  },
+  "flags": [
+   "tempo_200_plus"
+  ]
+ },
+ {
+  "window": 44,
+  "index": 4680,
+  "song_id": "b3499b2555cb865d0f75e56f15353c69",
+  "start": 22.3,
+  "end": 27.875,
+  "bpm": 172.2,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 1,
+   "feel": null,
+   "fills": 1,
+   "groove": null,
+   "intensity": 4,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 45,
+  "index": 4752,
+  "song_id": "b5db0015021f33aba37fce031c6e5e54",
+  "start": 82.286,
+  "end": 89.143,
+  "bpm": 140.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 4,
+   "subdivision": "8th",
+   "timekeeper": "ride",
+   "genre": "electronic"
+  },
+  "flags": []
+ },
+ {
+  "window": 46,
+  "index": 4822,
+  "song_id": "b9f4b53fdd79f3e45f0207c705799dc3",
+  "start": 32.251,
+  "end": 34.938,
+  "bpm": 178.6,
+  "time_signature": "2/4",
+  "tags": {
+   "crashes": 2,
+   "density": 2,
+   "feel": null,
+   "fills": null,
+   "groove": null,
+   "intensity": 4,
+   "subdivision": "quarter",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 47,
+  "index": 5019,
+  "song_id": "c1bb3cfd6c079356c08bcabd70742894",
+  "start": 161.28,
+  "end": 168.96,
+  "bpm": 125.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": null,
+   "fills": null,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "quarter",
+   "timekeeper": "tom",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 48,
+  "index": 5188,
+  "song_id": "c8e9766bedaa3bfd3395de51fc08d709",
+  "start": 125.217,
+  "end": 139.13,
+  "bpm": 69.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 3,
+   "density": 1,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 1,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 49,
+  "index": 5256,
+  "song_id": "cdf4f8918da1cc38155d5f285c34f79c",
+  "start": 15.36,
+  "end": 23.04,
+  "bpm": 125.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": null,
+   "feel": null,
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 3,
+   "subdivision": null,
+   "timekeeper": null,
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 50,
+  "index": 5328,
+  "song_id": "d06ec76ddeabcacf864f7f84d238f987",
+  "start": 70.588,
+  "end": 77.647,
+  "bpm": 136.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "shuffle",
+   "intensity": 4,
+   "subdivision": null,
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 51,
+  "index": 5463,
+  "song_id": "d7703c252101eff6fa39303104a4b777",
+  "start": 93.134,
+  "end": 100.299,
+  "bpm": 134.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": null,
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 1,
+   "subdivision": "16th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 52,
+  "index": 5538,
+  "song_id": "db96a08bd5dc4a61af4367ea0b9218a4",
+  "start": 101.818,
+  "end": 109.091,
+  "bpm": 99.0,
+  "time_signature": "6/8",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": null,
+   "fills": 1,
+   "groove": "triplet",
+   "intensity": 3,
+   "subdivision": null,
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": [
+   "rare_meter"
+  ]
+ },
+ {
+  "window": 53,
+  "index": 5628,
+  "song_id": "ddfe48572fc55184941bc424a45b2c22",
+  "start": 90.947,
+  "end": 101.053,
+  "bpm": 95.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": null,
+   "intensity": 1,
+   "subdivision": "quarter",
+   "timekeeper": "hihat",
+   "genre": "country"
+  },
+  "flags": []
+ },
+ {
+  "window": 54,
+  "index": 5760,
+  "song_id": "e7827ee86d197d761b8b576ef5c5667c",
+  "start": 64.0,
+  "end": 73.143,
+  "bpm": 105.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 3,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 55,
+  "index": 5979,
+  "song_id": "f0cf22e7d09c9cf0b4431f783e987ca9",
+  "start": 81.231,
+  "end": 88.615,
+  "bpm": 130.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 2,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 56,
+  "index": 6137,
+  "song_id": "f48e840c83f8dc225c756ecf5bd0bcb1",
+  "start": 122.791,
+  "end": 133.953,
+  "bpm": 86.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 1,
+   "groove": "straight",
+   "intensity": 1,
+   "subdivision": "8th",
+   "timekeeper": "hihat",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 57,
+  "index": 6206,
+  "song_id": "f8c6adc3adaf84c256995269bf817c46",
+  "start": 59.259,
+  "end": 71.111,
+  "bpm": 81.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 2,
+   "feel": "normal",
+   "fills": 3,
+   "groove": "straight",
+   "intensity": 5,
+   "subdivision": "8th",
+   "timekeeper": "ride",
+   "genre": null
+  },
+  "flags": []
+ },
+ {
+  "window": 58,
+  "index": 6301,
+  "song_id": "fc82f780ffe9ad0f40d20bfc31f2219a",
+  "start": 116.757,
+  "end": 129.73,
+  "bpm": 74.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 3,
+   "density": 4,
+   "feel": "normal",
+   "fills": 3,
+   "groove": null,
+   "intensity": 5,
+   "subdivision": "quarter",
+   "timekeeper": "hihat",
+   "genre": "rock"
+  },
+  "flags": []
+ },
+ {
+  "window": 59,
+  "index": 6387,
+  "song_id": "ff132d7174f4b26733d66ea92334334b",
+  "start": 48.0,
+  "end": 56.0,
+  "bpm": 120.0,
+  "time_signature": "4/4",
+  "tags": {
+   "crashes": 1,
+   "density": 3,
+   "feel": "normal",
+   "fills": 3,
+   "groove": "shuffle",
+   "intensity": 1,
+   "subdivision": null,
+   "timekeeper": "ride",
+   "genre": null
+  },
+  "flags": []
+ }
+]

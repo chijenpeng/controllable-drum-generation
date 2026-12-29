@@ -1,0 +1,129 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the report."
+title: "Controllable Drum Generation for Multitrack MIDI"
+type: software
+authors:
+  - given-names: Yen-Chung
+    family-names: Chen
+    affiliation: National Taiwan University
+  - given-names: Hsiao-Tsung
+    family-names: Chung
+    affiliation: National Taiwan University
+  - given-names: Min
+    family-names: Lai
+    affiliation: National Taiwan University
+  - given-names: Chi-Jen
+    family-names: Peng
+    affiliation: National Taiwan University
+date-released: 2026-12-30
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/chijenpeng/controllable-drum-generation"
+keywords:
+  - symbolic music generation
+  - drum generation
+  - controllable generation
+  - MIDI
+preferred-citation:
+  type: report
+  title: "Controllable Drum Generation for Multitrack MIDI"
+  authors:
+    - given-names: Yen-Chung
+      family-names: Chen
+    - given-names: Hsiao-Tsung
+      family-names: Chung
+    - given-names: Min
+      family-names: Lai
+    - given-names: Chi-Jen
+      family-names: Peng
+  institution:
+    name: National Taiwan University
+  year: 2026
+  notes: "Final project report, Deep Learning for Music Analysis and Generation (DeepMIR), Fall 2026."
+references:
+  - type: article
+    title: "The GigaMIDI Dataset with Features for Expressive Music Performance Detection"
+    authors:
+      - given-names: Keon Ju M.
+        family-names: Lee
+      - given-names: Jeff
+        family-names: Ens
+      - given-names: Sara
+        family-names: Adkins
+      - given-names: Pedro
+        family-names: Sarmento
+      - given-names: Mathieu
+        family-names: Barthet
+      - given-names: Philippe
+        family-names: Pasquier
+    year: 2025
+    journal: "Transactions of the International Society for Music Information Retrieval"
+    doi: 10.5334/tismir.203
+  - type: article
+    title: "Anticipatory Music Transformer"
+    authors:
+      - given-names: John
+        family-names: Thickstun
+      - given-names: David
+        family-names: Hall
+      - given-names: Chris
+        family-names: Donahue
+      - given-names: Percy
+        family-names: Liang
+    year: 2023
+    journal: "Transactions on Machine Learning Research"
+    url: "https://arxiv.org/abs/2306.08620"
+  - type: generic
+    title: "MIDI-LLM: Improving Text-to-MIDI Music Generation via Adapting Large Language Models"
+    authors:
+      - given-names: Shih-Lun
+        family-names: Wu
+      - given-names: Dave
+        family-names: Carlton
+      - given-names: Ryan
+        family-names: Miyakawa
+      - given-names: Yoon
+        family-names: Kim
+      - given-names: Chris
+        family-names: Donahue
+      - given-names: Cheng-Zhi Anna
+        family-names: Huang
+    year: 2025
+    url: "https://arxiv.org/abs/2511.03942"
+  - type: generic
+    title: "CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages"
+    authors:
+      - given-names: Shangda
+        family-names: Wu
+      - given-names: Zhancheng
+        family-names: Guo
+      - given-names: Ruibin
+        family-names: Yuan
+      - given-names: Junyan
+        family-names: Jiang
+      - given-names: Seungheon
+        family-names: Doh
+      - given-names: Gus
+        family-names: Xia
+      - given-names: Juhan
+        family-names: Nam
+      - given-names: Xiaobing
+        family-names: Li
+      - given-names: Feng
+        family-names: Yu
+      - given-names: Maosong
+        family-names: Sun
+    year: 2025
+    url: "https://arxiv.org/abs/2502.10362"
+  - type: report
+    title: "Qwen3 Technical Report"
+    authors:
+      - name: "Qwen Team"
+    year: 2025
+    url: "https://arxiv.org/abs/2505.09388"
+  - type: software
+    title: "Llama 3.2"
+    authors:
+      - name: "Meta"
+    year: 2024
+    url: "https://www.llama.com/llama3_2/license/"

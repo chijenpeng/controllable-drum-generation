@@ -1,0 +1,13 @@
+full_tags - no_tags: 150 paired segments from 150 songs
+  onset_f1_class         +0.160  [+0.122, +0.195] *
+  onset_f1_class_macro   +0.138  [+0.106, +0.168] *
+  onset_f1               +0.057  [+0.026, +0.086] *
+  onset_precision        +0.046  [+0.011, +0.080] *
+  onset_recall           +0.047  [+0.012, +0.081] *
+  f1_kick                +0.046  [-0.004, +0.091]
+  f1_snare               +0.114  [+0.056, +0.169] *
+  f1_hh_closed           +0.232  [+0.167, +0.293] *
+  density_ratio          -0.096  [-0.216, +0.012]
+  class_jsd              -0.191  [-0.230, -0.151] *
+  groove_sim             +0.131  [+0.094, +0.163] *
+  layer_acc              +0.175  [+0.107, +0.251] *

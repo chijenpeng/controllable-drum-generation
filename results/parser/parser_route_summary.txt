@@ -1,0 +1,83 @@
+Parser route, end-to-end control: the protocol's 60 windows x 26 requested values, splice scorer. The three runs use the same windows and seeds:
+  AMT-Tag original  asks for one value; the other tags keep the window's values (tag control, after the stop-rule fix)
+  perfect parser    asks for one value; the other 7 drum tags are NA (parser route with a perfect parse)
+  p6 parser         the sentence parsed by prompt version 6; drum tags it does not mention are NA (parser route as a user gets it)
+tag match = share of requests whose value is actually played. In brackets: corrected for the share that matches without following the request (empirical null; 0 = no control).
+
+tag           AMT-Tag original    perfect parser         p6 parser
+intensity         0.630 (+0.537)      0.613 (+0.517)      0.560 (+0.451)
+crashes           0.706 (+0.558)      0.728 (+0.592)      0.633 (+0.450)
+timekeeper        0.592 (+0.515)      0.603 (+0.526)      0.406 (+0.289)
+density           0.423 (+0.282)      0.347 (+0.188)      0.333 (+0.173)
+fills             0.642 (+0.333)      0.617 (+0.300)      0.617 (+0.300)
+subdivision       0.467 (+0.318)      0.550 (+0.411)      0.494 (+0.336)
+feel              0.342 (+0.056)      0.400 (+0.106)      0.400 (+0.106)
+
+Paired differences (tag match, window by window; bootstrap over windows, 10000 resamples, 95% interval; a difference is real only if the interval excludes 0)
+tag             perfect − AMT-Tag original                  p6 − perfect
+intensity            -0.017 [-0.077, +0.043]         -0.053 [-0.087, -0.020]
+crashes              +0.022 [-0.044, +0.089]         -0.094 [-0.150, -0.044]
+timekeeper           +0.011 [-0.047, +0.069]         -0.197 [-0.256, -0.142]
+density              -0.077 [-0.140, -0.013]         -0.013 [-0.053, +0.023]
+fills                -0.025 [-0.133, +0.083]         +0.000 [+0.000, +0.000]
+subdivision          +0.083 [-0.000, +0.167]         -0.056 [-0.117, -0.000]
+feel                 +0.058 [-0.008, +0.117]         +0.000 [+0.000, +0.000]
+
+Tag match per value (AMT-Tag original / perfect parser / p6)
+  intensity    1          0.68 / 0.70 / 0.72
+  intensity    2          0.60 / 0.68 / 0.68
+  intensity    3          0.42 / 0.35 / 0.35
+  intensity    4          0.67 / 0.55 / 0.27
+  intensity    5          0.78 / 0.78 / 0.78
+  crashes      1          0.98 / 0.98 / 0.98
+  crashes      2          0.62 / 0.68 / 0.52
+  crashes      3          0.52 / 0.52 / 0.40
+  timekeeper   crash      0.35 / 0.43 / 0.18
+  timekeeper   hihat      0.92 / 0.90 / 0.72
+  timekeeper   none       0.72 / 0.60 / 0.33
+  timekeeper   open_hh    0.50 / 0.53 / 0.42
+  timekeeper   ride       0.78 / 0.80 / 0.45
+  timekeeper   tom        0.28 / 0.35 / 0.33
+  density      1          0.40 / 0.43 / 0.43
+  density      2          0.45 / 0.33 / 0.23
+  density      3          0.50 / 0.42 / 0.40
+  density      4          0.40 / 0.22 / 0.27
+  density      5          0.37 / 0.33 / 0.33
+  fills        1          0.77 / 0.72 / 0.72
+  fills        3          0.52 / 0.52 / 0.52
+  subdivision  16th       0.37 / 0.45 / 0.37
+  subdivision  8th        0.58 / 0.67 / 0.65
+  subdivision  quarter    0.45 / 0.53 / 0.47
+  feel         half-time  0.10 / 0.15 / 0.15
+  feel         normal     0.58 / 0.65 / 0.65
+
+Sentences not parsed exactly: hits with the perfect parser → with p6 / windows using the sentence (largest loss first)
+  [timekeeper=ride] wrong  12 → 0 / 15  疊音鈸那片拿來打拍子  ⇒ {"timekeeper": "hihat"}
+  [timekeeper=hihat] wrong  15 → 4 / 15  腳踏鈸踩緊，拍子就打在上面  ⇒ {"timekeeper": "tom", "subdivision": "quarter"}
+  [crashes=2] wrong  11 → 1 / 15  開頭點一下碎音鈸，後面就不用了  ⇒ {"crashes": 1}
+  [timekeeper=ride] wrong  10 → 1 / 15  Could you switch the time over to that big cymbal on your right?  ⇒ {"timekeeper": "crash"}
+  [timekeeper=none] missed  9 → 0 / 15  Drop the time-keeping on top; kick and snare can carry it.  ⇒ {}
+  [subdivision=quarter] missed  9 → 1 / 15  For your time, just play the beats, no subdividing.  ⇒ {"timekeeper": "none", "density": 2}
+  [timekeeper=crash] wrong   8 → 0 / 15  這段 crash 當 ride 打  ⇒ {"timekeeper": "ride", "crashes": 1}
+  [intensity=4] wrong  10 → 3 / 15  This part needs to be loud.  ⇒ {"intensity": 5}
+  [crashes=3] missed 10 → 3 / 15  每一小節開頭都給我一個鈸  ⇒ {"fills": 3}
+  [timekeeper=crash] wrong   7 → 0 / 15  拍子改在碎音鈸上走，糊一點沒關係  ⇒ {"timekeeper": "hihat", "subdivision": "quarter", "density": 2}
+  [timekeeper=none] missed 11 → 4 / 15  拍子不用鈸來帶，大鼓小鼓自己撐  ⇒ {"density": 2}
+  [intensity=4] wrong   6 → 0 / 15  下手重一點，打大聲  ⇒ {"intensity": 5}
+  [timekeeper=open_hh] wrong   6 → 0 / 15  hi-hat 別踩死，開著打拍子  ⇒ {"timekeeper": "hihat", "subdivision": "quarter"}
+  [density=2] missed  6 → 1 / 15  Four-on-the-floor kick, please.  ⇒ {}
+  [subdivision=16th] wrong   7 → 2 / 15  Count the time 'one-e-and-a' all the way through.  ⇒ {"subdivision": "8th"}
+  [intensity=4] wrong   8 → 4 / 15  Dig in and really lean on it.  ⇒ {"intensity": 5}
+  [density=4] extra   5 → 3 / 15  kick snare 踩多一點打多一點，但別塞爆  ⇒ {"density": 4, "intensity": 4}
+  [timekeeper=tom] extra   3 → 1 / 15  落地鼓穩穩地帶著走  ⇒ {"timekeeper": "tom", "subdivision": "quarter", "density": 2, "intensity": 3, "groove": "straight", "feel": "normal"}
+  [timekeeper=open_hh] extra  10 → 9 / 15  Open up the hi-hat and keep time on it.  ⇒ {"timekeeper": "open_hh", "subdivision": "quarter"}
+  [density=2] wrong   4 → 3 / 15  kick snare 走最陽春的那種  ⇒ {"density": 1, "intensity": 1}
+  [density=3] extra   8 → 7 / 15  中等密度就好，大鼓小鼓不要太空也不要太滿  ⇒ {"density": 3, "intensity": 3}
+  [subdivision=8th] missed 10 → 9 / 15  拍子照 1 and 2 and 那樣走  ⇒ {"groove": "shuffle", "feel": "normal"}
+  [intensity=5] extra  13 → 13/ 15  全力去打，ff 到底  ⇒ {"intensity": 5, "fills": 1}
+  [density=4] wrong   3 → 4 / 15  Let's get pretty busy with the kick and snare.  ⇒ {"density": 5}
+  [intensity=1] extra  10 → 11/ 15  Barely touch the drums, almost a whisper.  ⇒ {"density": 1, "intensity": 1}
+  [timekeeper=tom] extra   5 → 6 / 15  How about carrying the pulse on the toms?  ⇒ {"timekeeper": "tom", "subdivision": "quarter"}
+  [density=4] wrong   3 → 5 / 15  Pack in plenty of kick and snare hits, but leave a little air.  ⇒ {"density": 5, "intensity": 2}
+  [density=4] wrong   2 → 4 / 15  大鼓小鼓可以打得蠻忙的  ⇒ {"density": 5}
+  [subdivision=quarter] extra   6 → 10/ 15  跟著 click 一拍一下，不要切細  ⇒ {"timekeeper": "hihat", "subdivision": "quarter"}
