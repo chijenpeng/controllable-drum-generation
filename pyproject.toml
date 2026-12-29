@@ -27,7 +27,7 @@ classifiers = [
 dependencies = [
     "torch>=2.6",
     "transformers>=4.56,<5",
-    "peft>=0.15",
+    "peft>=0.15,<0.23",  # tested 0.15-0.22; newer releases drop Transformers < 5.6
     "accelerate>=0.34",
     "huggingface_hub>=0.25",
     "anticipation @ git+https://github.com/jthickstun/anticipation.git@af37397922665a0fb8d474d7988b0f3755a38d45",

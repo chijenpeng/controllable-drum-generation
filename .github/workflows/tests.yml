@@ -8,8 +8,8 @@ jobs:
   pytest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install (CPU PyTorch)
@@ -20,6 +20,7 @@ jobs:
       - name: Tests (those that need data or model weights are skipped)
         run: pytest -q
       - name: Statistics reproduce the saved outputs
+        shell: bash  # -eo pipefail
         run: |
           python analysis/paired_stats.py | diff - results/main_comparison/paired_stats/stats_output.txt
           python analysis/amt_tag_rerun_stats.py | diff - results/main_comparison/amt_tag_rerun/stats_output.txt
