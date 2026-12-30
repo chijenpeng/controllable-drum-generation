@@ -6,9 +6,6 @@
 
 The archives are assets of one GitHub release of this repository, fetched over plain HTTPS. Each archive holds one
 top-level folder ``<name>/``, so the files end up in ``checkpoints/<name>/``.
-
-While the repository is private, plain HTTPS downloads are refused: fetch the archives with the GitHub CLI
-(``gh release download checkpoints-v1 -R chijenpeng/controllable-drum-generation -D <dir>``) and use ``--from-dir``.
 """
 
 from __future__ import annotations
@@ -27,8 +24,8 @@ GITHUB_OWNER = "chijenpeng"
 RELEASE_TAG = "checkpoints-v1"
 REPOSITORY = f"{GITHUB_OWNER}/controllable-drum-generation"
 BASE_URL = f"https://github.com/{REPOSITORY}/releases/download/{RELEASE_TAG}"
-PRIVATE_HINT = (
-    f"If the repository is private, download with `gh release download {RELEASE_TAG} -R {REPOSITORY} -D <dir>` "
+FALLBACK_HINT = (
+    f"Alternatively, download with `gh release download {RELEASE_TAG} -R {REPOSITORY} -D <dir>` "
     "and pass --from-dir <dir>."
 )
 
@@ -95,7 +92,7 @@ def main(argv: list[str] | None = None) -> int:
                 try:
                     fetch(f"{BASE_URL}/{path.name}", path)
                 except urllib.error.URLError as e:
-                    raise SystemExit(f"could not download {BASE_URL}/{path.name}: {e}\n{PRIVATE_HINT}") from e
+                    raise SystemExit(f"could not download {BASE_URL}/{path.name}: {e}\n{FALLBACK_HINT}") from e
         got = sha256(path)
         if got != want:
             print(f"BAD {path.name} sha256 {got}, expected {want}")

@@ -96,8 +96,7 @@ Checkpoints are assets of the `checkpoints-v1` release of this repository:
 python scripts/download_checkpoints.py                   # into checkpoints/<name>/, sha256-checked
 ```
 
-While the repository is private, use `gh release download` and `--from-dir`
-([`checkpoints/README.md`](checkpoints/README.md), which also says which checkpoint each result uses).
+[`checkpoints/README.md`](checkpoints/README.md) says which checkpoint each result uses.
 
 The data are not redistributed. They are rebuilt from [GigaMIDI](https://huggingface.co/datasets/Metacreation/GigaMIDI)
 (gated: accept its terms on Hugging Face): [`data/README.md`](data/README.md) fetches the listed songs, re-cuts them

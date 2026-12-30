@@ -7,8 +7,7 @@ python scripts/download_checkpoints.py                   # every checkpoint into
 python scripts/download_checkpoints.py --only amt_tag    # one of them (repeatable)
 ```
 
-While the repository is private, plain HTTPS downloads are refused. Download the archives with the GitHub CLI and unpack
-them with the same sha256 check:
+Archives downloaded another way, for example with the GitHub CLI, are unpacked with the same sha256 check:
 
 ```bash
 gh release download checkpoints-v1 -R chijenpeng/controllable-drum-generation -D <dir>
